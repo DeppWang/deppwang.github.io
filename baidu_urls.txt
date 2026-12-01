@@ -1,7 +1,6 @@
 https://depp.wang/2026/personal-system-handbook/
 https://depp.wang/2026/devices-and-software/
 https://depp.wang/2026/software-for-agents/
-https://depp.wang/2026/agent-facing-software/
 https://depp.wang/2026/wake-up-early/
 https://depp.wang/2026/ai-api-relay/
 https://depp.wang/2026/find-your-sport/
@@ -98,3 +97,4 @@ https://depp.wang/2022/12/08/nginx-hidden-rewrite/
 https://depp.wang/2022/12/04/read-1984/
 https://depp.wang/2022/11/24/change-chrome-default-keyboard-shortcuts/
 https://depp.wang/2022/11/23/iphone-call-to-mac/
+https://depp.wang/2022/11/22/message-iphone-to-mac/
