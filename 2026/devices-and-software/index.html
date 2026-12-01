@@ -1,0 +1,1188 @@
+<!doctype html>
+
+
+
+
+<html class="theme-next pisces" lang="zh-Hans">
+<head><meta name="generator" content="Hexo 3.9.0">
+  <meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<meta name="google-site-verification" content="hOzwzcL7Td1p_evvLmRBasbQKy5-i5AgJwNLD2vHKJ8">
+
+
+
+
+
+
+<meta http-equiv="Cache-Control" content="no-transform">
+<meta http-equiv="Cache-Control" content="no-siteapp">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+  <link href="/lib/fancybox/source/jquery.fancybox.css?v=2.1.5" rel="stylesheet" type="text/css">
+
+
+
+
+  
+  
+  
+  
+
+  
+    
+    
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+    
+    
+    <link href="//fonts.googleapis.com/css?family=Bookerly:300,300italic,400,400italic,700,700italic&subset=latin,latin-ext" rel="stylesheet" type="text/css">
+  
+
+
+
+
+
+
+<link href="/lib/font-awesome/css/font-awesome.min.css?v=4.6.2" rel="stylesheet" type="text/css">
+
+<link href="/css/main.css?v=5.1.1" rel="stylesheet" type="text/css">
+
+
+  <meta name="keywords" content="软件,效率,个人系统,设备,">
+
+
+
+
+
+  <link rel="alternate" href="/rss2.xml" title="德普王" type="application/atom+xml">
+
+
+
+
+  <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico?v=5.1.1">
+
+
+
+
+
+
+<meta name="description" content="买电脑，是选 Mac 还是 Windows？ 以前我选电脑，更多是看配置。后来用的设备多了，我发现还得先想清楚：这台电脑要做什么，会不会经常带出门，有没有其他设备可以分担任务。弄清楚这些，选电脑时就不会只盯着某一项配置了。 这是《一个程序员的个人系统搭建手册》的第一篇。我想从每天都要接触的设备和软件讲起：它们不一定要买最贵的，但要满足自己的需求，设备用得久一点，软件用得顺手一点。">
+<meta name="keywords" content="软件,效率,个人系统,设备">
+<meta property="og:type" content="article">
+<meta property="og:title" content="设备与软件：先搭一个稳定的生产力环境">
+<meta property="og:url" content="https://depp.wang/2026/devices-and-software/index.html">
+<meta property="og:site_name" content="德普王">
+<meta property="og:description" content="买电脑，是选 Mac 还是 Windows？ 以前我选电脑，更多是看配置。后来用的设备多了，我发现还得先想清楚：这台电脑要做什么，会不会经常带出门，有没有其他设备可以分担任务。弄清楚这些，选电脑时就不会只盯着某一项配置了。 这是《一个程序员的个人系统搭建手册》的第一篇。我想从每天都要接触的设备和软件讲起：它们不一定要买最贵的，但要满足自己的需求，设备用得久一点，软件用得顺手一点。">
+<meta property="og:locale" content="zh-Hans">
+<meta property="og:image" content="https://hexoblog.r2.depp.wang/202611301796042753.jpg">
+<meta property="og:image" content="https://hexoblog.r2.depp.wang/202611301796042664.jpg">
+<meta property="og:image" content="https://hexoblog.r2.depp.wang/202611301795999456.png">
+<meta property="og:updated_time" content="2026-12-01T00:36:13.755Z">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="设备与软件：先搭一个稳定的生产力环境">
+<meta name="twitter:description" content="买电脑，是选 Mac 还是 Windows？ 以前我选电脑，更多是看配置。后来用的设备多了，我发现还得先想清楚：这台电脑要做什么，会不会经常带出门，有没有其他设备可以分担任务。弄清楚这些，选电脑时就不会只盯着某一项配置了。 这是《一个程序员的个人系统搭建手册》的第一篇。我想从每天都要接触的设备和软件讲起：它们不一定要买最贵的，但要满足自己的需求，设备用得久一点，软件用得顺手一点。">
+<meta name="twitter:image" content="https://hexoblog.r2.depp.wang/202611301796042753.jpg">
+
+
+
+<script type="text/javascript" id="hexo.configurations">
+  var NexT = window.NexT || {};
+  var CONFIG = {
+    root: '/',
+    scheme: 'Pisces',
+    sidebar: {"position":"left","display":"post","offset":12,"offset_float":0,"b2t":false,"scrollpercent":false},
+    fancybox: true,
+    motion: false,
+    duoshuo: {
+      userId: '0',
+      author: '博主'
+    },
+    algolia: {
+      applicationID: 'IQPKMP0VXO',
+      apiKey: 'd3e6a74afaebeb6b9c3a26eee410f08e',
+      indexName: 'deppwang',
+      hits: {"per_page":10},
+      labels: {"input_placeholder":"输入关键字","hits_empty":"没有找到与 ${query} 相关的内容","hits_stats":"${hits} 条相关记录，共耗时 ${time} ms"}
+    }
+  };
+</script>
+
+
+
+  <link rel="canonical" href="https://depp.wang/2026/devices-and-software/">
+
+
+
+
+
+  <title>设备与软件：先搭一个稳定的生产力环境 | 德普王</title>
+</head>
+
+<body itemscope="" itemtype="http://schema.org/WebPage" lang="zh-Hans">
+
+  
+
+
+
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-X3HG6GE96C"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-X3HG6GE96C');
+</script>
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+    
+  
+
+  <div class="container sidebar-position-left page-post-detail ">
+    <div class="headband"></div>
+
+    <header id="header" class="header" itemscope="" itemtype="http://schema.org/WPHeader">
+      <div class="header-inner"><div class="site-brand-wrapper">
+  <div class="site-meta ">
+    
+
+    <div class="custom-logo-site-title">
+      <a href="/" class="brand" rel="start">
+        <span class="logo-line-before"><i></i></span>
+        <span class="site-title">德普王</span>
+        <span class="logo-line-after"><i></i></span>
+      </a>
+    </div>
+      
+        <p class="site-subtitle">一位爱折腾的程序员</p>
+      
+  </div>
+
+  <div class="site-nav-toggle">
+    <button>
+      <span class="btn-bar"></span>
+      <span class="btn-bar"></span>
+      <span class="btn-bar"></span>
+    </button>
+  </div>
+</div>
+
+<nav class="site-nav">
+  
+
+  
+    <ul id="menu" class="menu">
+      
+        
+        <li class="menu-item menu-item-home">
+          <a href="/" rel="section">
+            
+            首页
+          </a>
+        </li>
+      
+        
+        <li class="menu-item menu-item-tech">
+          <a href="/tags/技术/" rel="section">
+            
+            技术
+          </a>
+        </li>
+      
+        
+        <li class="menu-item menu-item-life">
+          <a href="/tags/生活/" rel="section">
+            
+            生活
+          </a>
+        </li>
+      
+        
+        <li class="menu-item menu-item-decorate">
+          <a href="/tags/装修/" rel="section">
+            
+            装修
+          </a>
+        </li>
+      
+        
+        <li class="menu-item menu-item-tools">
+          <a href="/tools/" rel="section">
+            
+            工具
+          </a>
+        </li>
+      
+        
+        <li class="menu-item menu-item-about">
+          <a href="/about" rel="section">
+            
+            关于
+          </a>
+        </li>
+      
+
+      
+        <li class="menu-item menu-item-search">
+          
+            <a href="javascript:;" class="popup-trigger">
+          
+            
+            搜索
+          </a>
+        </li>
+      
+    </ul>
+  
+
+  
+    <div class="site-search">
+      
+  
+  <div class="algolia-popup popup search-popup">
+    <div class="algolia-search">
+      <div class="algolia-search-input-icon">
+        <i class="fa fa-search"></i>
+      </div>
+      <div class="algolia-search-input" id="algolia-search-input"></div>
+    </div>
+
+    <div class="algolia-results">
+      <div id="algolia-stats"></div>
+      <div id="algolia-hits"></div>
+      <div id="algolia-pagination" class="algolia-pagination"></div>
+    </div>
+
+    <span class="popup-btn-close">
+      <i class="fa fa-times-circle"></i>
+    </span>
+  </div>
+
+
+
+
+    </div>
+  
+</nav>
+
+
+
+ </div>
+    </header>
+
+    <main id="main" class="main">
+      <div class="main-inner">
+        <div class="content-wrap">
+          <div class="cf-turnstile" data-sitekey="0x4AAAAAAAPF8TuhkibCKuDf" data-callback="javascriptCallback"></div>
+          <div id="content" class="content">
+            
+
+  <div id="posts" class="posts-expand">
+    
+
+  
+
+  
+  
+  
+
+  <article class="post post-type-normal " itemscope="" itemtype="http://schema.org/Article">
+    <link itemprop="mainEntityOfPage" href="https://depp.wang/2026/devices-and-software/">
+
+    <span hidden itemprop="author" itemscope="" itemtype="http://schema.org/Person">
+      <meta itemprop="name" content="deppwang">
+      <meta itemprop="description" content="">
+      <meta itemprop="image" content="/images/deppwang.png">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope="" itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="德普王">
+    </span>
+
+    
+      <header class="post-header">
+
+        
+        
+          <h1 class="post-title" itemprop="name headline">设备与软件：先搭一个稳定的生产力环境</h1>
+        
+
+        <div class="post-meta">
+          <span class="post-time">
+            
+              <span class="post-meta-item-icon">
+                <i class="fa fa-calendar-o"></i>
+              </span>
+              
+                <span class="post-meta-item-text">发表于</span>
+              
+              <time title="创建于" itemprop="dateCreated datePublished" datetime="2026-12-01T08:35:44+08:00">
+                2026-12-01
+              </time>
+            
+
+            
+              <span class="post-meta-divider">|</span>
+            
+
+            
+              <span class="post-meta-item-icon">
+                <i class="fa fa-calendar-check-o"></i>
+              </span>
+              
+                <span class="post-meta-item-text">更新于</span>
+              
+              <time title="更新于" itemprop="dateModified" datetime="2026-12-01T08:35:44+08:00">
+                2026-12-01
+              </time>
+            
+          </span>
+
+          
+
+          
+            
+              <span class="post-comments-count">
+                <span class="post-meta-divider">|</span>
+                <span class="post-meta-item-icon">
+                  <i class="fa fa-comment-o"></i>
+                </span>
+                <a href="/2026/devices-and-software/#comments" itemprop="discussionUrl">
+                  <span class="post-comments-count disqus-comment-count" data-disqus-identifier="2026/devices-and-software/" itemprop="commentCount"></span>
+                </a>
+              </span>
+            
+          
+
+          
+          
+             <span id="/2026/devices-and-software/" class="leancloud_visitors" data-flag-title="设备与软件：先搭一个稳定的生产力环境">
+               <span class="post-meta-divider">|</span>
+               <span class="post-meta-item-icon">
+                 <i class="fa fa-eye"></i>
+               </span>
+               
+                 <span class="post-meta-item-text">阅读次数 </span>
+               
+                 <span class="leancloud-visitors-count"></span>
+             </span>
+          
+
+          
+
+          
+
+          
+
+        </div>
+      </header>
+    
+
+    <div class="post-body" itemprop="articleBody">
+
+      
+      
+
+      
+        <p><img src="https://hexoblog.r2.depp.wang/202611301796042753.jpg" alt=""></p>
+<p>买电脑，是选 Mac 还是 Windows？</p>
+<p>以前我选电脑，更多是看配置。后来用的设备多了，我发现还得先想清楚：这台电脑要做什么，会不会经常带出门，有没有其他设备可以分担任务。弄清楚这些，选电脑时就不会只盯着某一项配置了。</p>
+<p>这是《一个程序员的个人系统搭建手册》的第一篇。我想从每天都要接触的设备和软件讲起：它们不一定要买最贵的，但要满足自己的需求，设备用得久一点，软件用得顺手一点。</p>
+<a id="more"></a>
+
+<h2 id="01-先想清楚电脑要做什么"><a href="#01-先想清楚电脑要做什么" class="headerlink" title="01 先想清楚电脑要做什么"></a>01 先想清楚电脑要做什么</h2><p>如果是做设计、开发，或者平时会接触技术相关的东西，我会优先考虑 Mac。如果主要用来玩游戏，或者工作中需要使用一些工程设计软件，如 CAD，我会优先考虑 Windows。买 Mac 之前，最好先确认自己需要的软件和游戏能否在 macOS 上运行。</p>
+<p>我倾向 Mac，也和自己的使用经历有关。2018 年我买了一台 8GB 内存的 MacBook Pro，到现在做一些轻度的事情还能正常使用。虽然电池已经不太耐用了，屏幕也因为我不小心进水有些漏光。</p>
+<p>我上大学时也买过一台 Windows 电脑，用了几年后给了表妹，具体型号已经记不清了。2018 年，我又帮我弟买了一台 i7 版本的戴尔游匣 G3，当时花了 7500 元左右，现在用起来已经很卡了。通过这几台电脑对比，我觉得 Mac 用久之后依然比较流畅，也更耐用一些。</p>
+<p>如果确定买 Mac，接下来就要看这台电脑会怎么用。如果主要在家里用，不需要带着走，可以考虑 Mac mini。如果经常带出门用，预算有限，可以看看 MacBook Neo；对性能要求更高一些，考虑 MacBook Air；预算充足，对性能要求特别高，又能接受其重量，考虑 MacBook Pro。</p>
+<p>买之前，先确认自己要用的软件和任务是否适合对应的配置。</p>
+<h3 id="我的-MacBook-Air-和-Mac-mini-是怎么分工的"><a href="#我的-MacBook-Air-和-Mac-mini-是怎么分工的" class="headerlink" title="我的 MacBook Air 和 Mac mini 是怎么分工的"></a>我的 MacBook Air 和 Mac mini 是怎么分工的</h3><p>做软件后端开发，MacBook 只能买 Pro，Air 胜任不了。我原来一直是这么想的。</p>
+<p>后来准备买 14 寸 MacBook Pro 时，看到后端同事用 M2、16G + 256G 的 MacBook Air 也没有问题，我改变了想法，最后买了 15 寸 M4 MacBook Air，24G + 512G。对我来说，这个配置做后端开发够用了。</p>
+<p>另外，我家里已经有一台 32G 的 Mac mini，高负载、长时间运行的应用可以放在上面跑，它还兼做 NAS 和个人服务器。所以我不需要让笔记本承担所有任务，买电脑时也不必只按照最重的任务去选配置。</p>
+<p>如果条件允许，我建议尽量准备两台电脑：一台放在家里作为个人服务器，运行需要长时间开启的应用和服务；另一台可以随时带出门使用。家里的 Mac mini 功耗比较低，适合长期开机，很多任务可以交给它跑。</p>
+<p>不用一开始就买两台，可以先根据自己的需要选。如果主要在家办公，可以先买 Mac mini；如果经常需要带电脑出门，就先买 MacBook 笔记本。以后有需要、预算也允许时，再补上另一台。</p>
+<p>因为有两台电脑分担任务，配置不一定都要买得很高。预算有限的话，可以根据实际需要考虑 16GB 内存的 Mac mini，带出门办公的笔记本也可以考虑 16GB。如果预算充足，又想让电脑用得久一些，也可以像我一样选高一点的配置。</p>
+<p>我选择 M4，还有系统版本的原因。我更喜欢 macOS Sequoia 15 的界面，其他 Mac 当时也没有升级到 macOS Tahoe 26。为了保持使用习惯一致，也方便以后迁移数据，我买回来后把系统降级到了 macOS 15。选购和降级的详细过程，可以看<a href="https://depp.wang/2026/m4-macbook-air/">《作为后端软件工程师，我为什么买 M4 MacBook Air 做主力开发机器》</a>。</p>
+<h2 id="02-显示器：先看自己用得舒不舒服"><a href="#02-显示器：先看自己用得舒不舒服" class="headerlink" title="02 显示器：先看自己用得舒不舒服"></a>02 显示器：先看自己用得舒不舒服</h2><p>我现在用的显示器都比较便宜：Lecoo 2K 显示器当时买成七八百元，红米 A27U 4K 节能版大约 1300 元。我对显示器的要求不算高，自己用下来觉得够用了。</p>
+<p>我有点近视，喜欢把字体调大一些。我测试下来，在 1280 × 720 HiDPI 分辨率下，Lecoo 2K 显示器反而比红米 A27U 4K 更清晰。红米这款显示器的 2K 版本，我看到拼多多是六百多元。</p>
+<p>如果你和我一样对显示器要求不高，又喜欢字体大一点，可以优先考虑 2K；如果视力比较好，希望屏幕里能放下更多内容，也可以考虑 4K。选之前最好按自己习惯的字体大小看看实际效果。</p>
+<p>亮度也要看使用环境。我之前的 Lecoo 显示器在阳光直射时看不清。红米这台亮度高一些，但我没有在阳光直射下用过，感觉可能也不太够用。</p>
+<p>支架要不要旋转升降，也看自己的使用场景。我偶尔会竖屏看代码和长文档，所以选了带旋转升降支架的版本。如果不需要竖屏、转动屏幕或调整高度，就不一定要为这些功能多花钱。</p>
+<p>我还对比过 Type-C 版。一根线连接笔记本可以同时传画面和供电，确实方便。但我家里有多台设备共用显示器，而且如果不想电脑连接时一直充电，Type-C 的优势就没那么明显。更多选购和对比过程，可以看我之前写的<a href="https://depp.wang/2026/27-inch-display/">显示器选购经验</a>。</p>
+<h2 id="03-软件：先把经常做的事情配顺手"><a href="#03-软件：先把经常做的事情配顺手" class="headerlink" title="03 软件：先把经常做的事情配顺手"></a>03 软件：先把经常做的事情配顺手</h2><p>电脑买回来之后，我不会一开始就装一大堆软件。我更关心的是每天有哪些事情会反复做，再看看有没有顺手的工具。</p>
+<p>我使用苹果生态，所以平时的软件以 macOS 和 iOS 为主。下面这些是我用得比较多的场景，Windows 用户也可以参考后面的工具清单。</p>
+<h3 id="打开和切换应用"><a href="#打开和切换应用" class="headerlink" title="打开和切换应用"></a>打开和切换应用</h3><p>我用 <a href="https://www.alfredapp.com/" target="_blank" rel="noopener">Alfred</a> 打开软件、网址和浏览器书签，也用它搜索和翻译。它可以通过 Workflows 增加功能，我之前翻译过一篇 <a href="https://depp.wang/2019/11/10/translate-alfred-workflows-help/">Alfred Workflows 帮助</a>，想进一步了解怎么用，可以从那里看起。</p>
+<p>打开多个应用之后，我用 <a href="https://manico.im/" target="_blank" rel="noopener">Manico</a> 设置快捷键，打开或切换常用应用；同一个应用开了多个窗口时，再用 <a href="https://bahoom.com/hyperswitch" target="_blank" rel="noopener">HyperSwitch</a> 切换窗口。一个解决应用之间的切换，一个解决同一应用里多个窗口的切换。</p>
+<h3 id="运行命令和-AI-Agent"><a href="#运行命令和-AI-Agent" class="headerlink" title="运行命令和 AI Agent"></a>运行命令和 AI Agent</h3><p>我现在的主力终端是 <a href="https://cmux.com/" target="_blank" rel="noopener">cmux</a>。AI Code Agent 执行完成后会通知我，不用一直盯着窗口；它支持上下左右分屏，可以在一个窗口运行多个 Agent。我还可以按用途建立不同的 Workspace，也能查看当前目录的文件和搜索网页。</p>
+<p>如果你平时不用终端，也不需要为了这篇文章专门装一个。它对我来说主要是开发和使用 Agent 的工具。</p>
+<h3 id="浏览器插件"><a href="#浏览器插件" class="headerlink" title="浏览器插件"></a>浏览器插件</h3><p>浏览器里，我会用 <a href="https://learn.chatgpt.com/docs/chrome-extension" target="_blank" rel="noopener">ChatGPT 扩展</a>让 Codex 读取网页、操作浏览器，帮忙找页面、点按钮或填内容。具体的使用场景可以看我写的<a href="https://depp.wang/2026/codex-two-features/">《Codex 我最喜欢的两个功能》</a>。</p>
+<p>Chrome 里除了 ChatGPT 扩展，我还常用用 <a href="https://chromewebstore.google.com/detail/icloud-%E5%AF%86%E7%A0%81/pejdijmoenmkgeppbflobdenhhabjlaj" target="_blank" rel="noopener">iCloud 密码</a>、<a href="https://chrome.google.com/webstore/detail/neatdownloadmanager-exten/cpcifbdmkopohnnofedkjghjiclmhdah" target="_blank" rel="noopener">NeatDownloadManager 插件</a>和 <a href="https://adblockplus.org/" target="_blank" rel="noopener">Adblock Plus</a>。</p>
+<h3 id="其他电脑软件"><a href="#其他电脑软件" class="headerlink" title="其他电脑软件"></a>其他电脑软件</h3><p>其他常用工具还有 <a href="https://support.apple.com/zh-cn/109016" target="_blank" rel="noopener">iCloud 钥匙串</a>，用来管理密码和两步验证码；<a href="https://www.neatdownloadmanager.com/" target="_blank" rel="noopener">NeatDownloadManager</a> 用来下载文件；<a href="https://nektony.com/mac-app-cleaner" target="_blank" rel="noopener">App Cleaner &amp; Uninstaller</a> 用来卸载软件、查找软件留下的文件。<a href="https://bobtranslate.com/" target="_blank" rel="noopener">Bob</a> 可以截图 OCR 和翻译，<a href="http://zh.xnipapp.com/" target="_blank" rel="noopener">Xnip</a> 截图和截长图，<a href="https://github.com/MonitorControl/MonitorControl" target="_blank" rel="noopener">MonitorControl</a> 可以控制外接显示器亮度，<a href="https://github.com/Mortennn/Dozer" target="_blank" rel="noopener">Dozer</a> 用来整理菜单栏。</p>
+<p>Windows 方面，我之前也记录过 <a href="https://wox.one/" target="_blank" rel="noopener">Wox</a>，用来快速启动应用；<a href="https://www.voidtools.com/zh-cn/" target="_blank" rel="noopener">Everything</a>，用来按名称查找文件；<a href="https://www.huorong.cn/" target="_blank" rel="noopener">火绒</a> 是安全软件；<a href="https://github.com/microsoft/terminal" target="_blank" rel="noopener">Windows Terminal</a> 可以用来操作命令行。</p>
+<p>这些工具不需要一口气全部装上。先找出自己每天重复做的事情，选一个工具试试，觉得确实有帮助，再慢慢配置。更多软件可以看我的<a href="https://depp.wang/tools/">常用工具推荐</a>。</p>
+<h2 id="04-手机：订阅应用和设备之间的配合"><a href="#04-手机：订阅应用和设备之间的配合" class="headerlink" title="04 手机：订阅应用和设备之间的配合"></a>04 手机：订阅应用和设备之间的配合</h2><p>选手机时，我更倾向于 iPhone。对我来说，一个重要原因是可以使用美区 Apple 账号下载、购买和订阅美区 App Store 里的软件和服务。</p>
+<p>如果没有美国银行卡，也可以通过兑换美区 Apple 礼品卡，使用账号余额购买应用或订阅支持的服务。需要注意的是，Apple 账号余额不能用来赠送礼品或礼品卡。</p>
+<p>我以前也是忠实的小米粉丝，但当时用过的小米手机品控体验不太好，后来就一直用苹果手机了。如果你更在意拍照美颜效果，或者对拍摄和散热有自己的要求，那可能安卓手机更适合你。</p>
+<p>苹果自带的提醒事项、日历、备忘录和照片，在 iPhone 和 Mac 之间配合起来也很方便。我基本用提醒事项管理待办，用备忘录记录一些私人的笔记，照片也基本通过 iCloud 同步。</p>
+<p>平时工作时，我还设置过把 iPhone 短信转发到 Mac，配合 MacCopier 提取验证码，不用频繁拿起手机。不过转发过来的垃圾短信也需要处理。设置过程可以看我之前写的 <a href="https://depp.wang/2022/11/22/message-iphone-to-mac/">iPhone 短信同步转发到 Mac</a>。</p>
+<p>iPhone 上我还用 <a href="https://apps.apple.com/cn/app/id439638720" target="_blank" rel="noopener">腾讯手机管家</a>防骚扰，用 <a href="https://apps.apple.com/cn/app/id1314212521" target="_blank" rel="noopener">PPHub</a> 查看 GitHub，用 <a href="https://apps.apple.com/us/app/mweb/id1403919533" target="_blank" rel="noopener">1 Write</a> 编辑 Markdown，用 <a href="https://workingcopyapp.com/" target="_blank" rel="noopener">Working Copy</a> 操作 Git 仓库。安卓方面，我之前记录过提供动作指导和训练记录的<a href="https://www.downkuai.com/android/130185.html" target="_blank" rel="noopener">健身宝典</a>，以及可以运行代码的 <a href="https://www.android-ide.com/" target="_blank" rel="noopener">AIDE</a>。</p>
+<h2 id="05-从哪里开始"><a href="#05-从哪里开始" class="headerlink" title="05 从哪里开始"></a>05 从哪里开始</h2><p>如果你也想把自己的设备和软件配置得更顺手，可以先从这几件事开始：</p>
+<ol>
+<li>看看自己需要用哪些软件、是否需要经常带电脑出门，再决定系统、机型和配置。如果已经有电脑，也可以先用现有设备，不急着换。</li>
+<li>如果需要外接显示器，先想想自己喜欢多大的字体、屏幕放在哪里、需不需要竖屏或调整高度，再去比较分辨率、亮度和支架。</li>
+<li>从每天最常做的一件事入手，比如打开软件、切换窗口或截图，找一个工具试用。确实能帮到自己，再考虑配置更多功能或付费。</li>
+</ol>
+<p>我原来也不太愿意为软件付费，后来想法慢慢变了。如果一个软件我经常用，确实解决了问题，体验也好，我愿意付费支持它。自己做软件开发，也希望有价值的软件能有人愿意付费，让开发者继续维护和改进。</p>
+<p>免费软件里也有很多好工具。但如果为了省钱，花很多时间寻找和处理问题，或者使用盗版带来安全和数据风险，付出的成本可能比买正版还高。具体要不要付费，还是看自己的需求和使用频率。</p>
+<p>设备和软件只是开始。后面我还想继续写：文件和笔记怎么保存，Obsidian 里的文章怎么发布，Mac mini 怎么兼做 NAS 和个人服务器，以及出门后怎么访问家里的设备。</p>
+<h2 id="06-更新、购买与答疑"><a href="#06-更新、购买与答疑" class="headerlink" title="06 更新、购买与答疑"></a>06 更新、购买与答疑</h2><p>后续内容我会放到小报童，把整个系列放在一起，保证每周至少更新一篇。</p>
+<p>手册的第一篇可以免费阅读。如果你觉得适合自己，可以在小报童购买完整专栏。专栏原价 79 元，优惠价 39 元，优惠截止到 2026 年 12 月 31 日，结束后恢复原价。</p>
+<p><img src="https://hexoblog.r2.depp.wang/202611301796042664.jpg" alt=""></p>
+<p>购买后可以加入读者群。阅读手册时，如果有看不懂的地方，或者跟着配置时遇到了问题，都可以在群里提问，我会在群里回答。每个人使用的设备和遇到的情况不一样，大家也可以交流自己的做法，让遇到类似问题的朋友一起参考。</p>
+<p><img src="https://hexoblog.r2.depp.wang/202611301795999456.png" alt=""></p>
+
+        
+        
+      
+    </div>
+
+    <div>
+      
+        
+<div id="wechat_subscriber" style="display: block; padding: 10px 0; margin: 20px auto; width: 100%; text-align: center">
+    <img id="wechat_subscriber_qcode" src="https://hexoblog.r2.depp.wang/202406221719028220.png" alt="deppwang wechat" style="width: 200px; max-width: 100%;">
+    <div></div>
+</div>
+
+
+      
+    </div>
+
+    <div>
+      
+        
+
+      
+    </div>
+
+    <div>
+      
+        
+  <ul class="post-copyright">
+    <li class="post-copyright-author">
+      <strong>本文作者：</strong>
+      deppwang
+    </li>
+    <li class="post-copyright-link">
+      <strong>本文链接：</strong>
+      <a href="https://depp.wang/2026/devices-and-software/" title="设备与软件：先搭一个稳定的生产力环境">https://depp.wang/2026/devices-and-software/</a>
+    </li>
+    <li class="post-copyright-license">
+      <strong>版权声明： </strong>
+      本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans" rel="external nofollow" target="_blank">CC BY-NC-SA 4.0</a> 许可协议。转载请注明出处！
+    </li>
+  </ul>
+
+
+      
+    </div>
+
+    <footer class="post-footer">
+      
+        <div class="post-tags">
+          
+            <a href="/tags/Software/" rel="tag"># 软件</a>
+          
+            <a href="/tags/效率/" rel="tag"># 效率</a>
+          
+            <a href="/tags/个人系统/" rel="tag"># 个人系统</a>
+          
+            <a href="/tags/设备/" rel="tag"># 设备</a>
+          
+        </div>
+      
+
+      
+        
+      
+
+      
+        <div class="post-nav">
+          <div class="post-nav-next post-nav-item">
+            
+              <a href="/2026/software-for-agents/" rel="next" title="未来的软件面向 Agent，未来已来">
+                <i class="fa fa-chevron-left"></i> 未来的软件面向 Agent，未来已来
+              </a>
+            
+          </div>
+
+          <span class="post-nav-divider"></span>
+
+          <div class="post-nav-prev post-nav-item">
+            
+              <a href="/2026/personal-system-handbook/" rel="prev" title="我把这些年折腾过的设备、软件和网络，整理成一本手册">
+                我把这些年折腾过的设备、软件和网络，整理成一本手册 <i class="fa fa-chevron-right"></i>
+              </a>
+            
+          </div>
+        </div>
+      
+
+      
+      
+    </footer>
+  </article>
+
+
+
+    <div class="post-spread">
+      
+    </div>
+  </div>
+
+
+          </div>
+          
+
+
+          
+  <script type="text/javascript">
+    function onSelectGiscus() {
+      document.getElementById('giscus-btn').style = 'background-color: #666; color: #fff;';
+      document.getElementsByClassName('giscus')[0].style = '';
+      document.getElementById('disqus_thread').style.display = 'none';
+      document.getElementById('disqus-btn').style = '';
+    }
+
+    function onSelectDisqus() {
+      document.getElementById('disqus-btn').style = 'background-color: #666; color: #fff;';
+      document.getElementById('disqus_thread').style = '';
+      document.getElementsByClassName('giscus')[0].style.display = 'none';
+      document.getElementById('giscus-btn').style = '';
+    }
+  </script>
+
+  <p>评论默认使用 <button id="giscus-btn" onclick="onSelectGiscus()" style="
+  background-color: #666; color: #fff;
+  ">giscus</button>，你也可以切换到 <button id="disqus-btn" onclick="onSelectDisqus()">disqus</button> 来留言。</p>
+  
+  <div class="comments" id="comments">
+    <script src="https://giscus.app/client.js" data-repo="deppwang/deppwang.github.io" data-repo-id="MDEwOlJlcG9zaXRvcnk5MDUwNTE0Nw==" data-category="Comments" data-category-id="DIC_kwDOBWT_u84CesZv" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="bottom" data-theme="preferred_color_scheme" data-lang="zh-CN" crossorigin="anonymous" async>
+    </script>
+    
+      <div id="disqus_thread" style="display: none;>
+        <noscript>
+          Please enable JavaScript to view the
+          <a href=" https:="" disqus.com="" ?ref_noscript"="">comments powered by Disqus.
+        
+      </div>
+    
+  </div>
+
+
+        </div>
+        
+          
+  
+  <div class="sidebar-toggle">
+    <div class="sidebar-toggle-line-wrap">
+      <span class="sidebar-toggle-line sidebar-toggle-line-first"></span>
+      <span class="sidebar-toggle-line sidebar-toggle-line-middle"></span>
+      <span class="sidebar-toggle-line sidebar-toggle-line-last"></span>
+    </div>
+  </div>
+
+  <aside id="sidebar" class="sidebar">
+    <div class="sidebar-inner">
+
+      
+
+      
+        <ul class="sidebar-nav motion-element">
+          <li class="sidebar-nav-toc sidebar-nav-active" data-target="post-toc-wrap">
+            文章目录
+          </li>
+          <li class="sidebar-nav-overview" data-target="site-overview">
+            站点概览
+          </li>
+        </ul>
+      
+
+      <section class="site-overview sidebar-panel">
+        <div class="site-author motion-element" itemprop="author" itemscope="" itemtype="http://schema.org/Person">
+          <img class="site-author-image" itemprop="image" src="/images/deppwang.png" alt="deppwang">
+          <p class="site-author-name" itemprop="name">deppwang</p>
+           
+              <p class="site-description motion-element" itemprop="description">每个人都需要有自己的哈姆雷特</p>
+          
+        </div>
+        <nav class="site-state motion-element">
+
+          
+            <div class="site-state-item site-state-posts">
+              <a href="/archives">
+                <span class="site-state-item-count">186</span>
+                <span class="site-state-item-name">文章</span>
+              </a>
+            </div>
+          
+
+          
+          
+
+          
+            
+            
+            <div class="site-state-item site-state-tags">
+              <a href="/tags/index.html">
+                <span class="site-state-item-count">422</span>
+                <span class="site-state-item-name">标签</span>
+              </a>
+            </div>
+          
+
+        </nav>
+
+        
+          <div class="feed-link motion-element">
+            <a href="/rss2.xml" rel="alternate">
+              <i class="fa fa-rss"></i>
+              RSS
+            </a>
+          </div>
+        
+
+        <div class="links-of-author motion-element">
+          
+            
+              <span class="links-of-author-item">
+                <a href="https://github.com/DeppWang" target="_blank" title="GitHub">
+                  
+                    <i class="fa fa-fw fa-github"></i>
+                  
+                  GitHub
+                </a>
+              </span>
+            
+              <span class="links-of-author-item">
+                <a href="https://twitter.com/deppwang1" target="_blank" title="Twitter">
+                  
+                    <i class="fa fa-fw fa-twitter"></i>
+                  
+                  Twitter
+                </a>
+              </span>
+            
+              <span class="links-of-author-item">
+                <a href="https://space.bilibili.com/336707243" target="_blank" title="BiliBili">
+                  
+                    <i class="fa fa-fw fa-globe"></i>
+                  
+                  BiliBili
+                </a>
+              </span>
+            
+              <span class="links-of-author-item">
+                <a href="https://www.youtube.com/@deppwang" target="_blank" title="YouTube">
+                  
+                    <i class="fa fa-fw fa-globe"></i>
+                  
+                  YouTube
+                </a>
+              </span>
+            
+              <span class="links-of-author-item">
+                <a href="https://www.douban.com/people/139800484/" target="_blank" title="豆瓣">
+                  
+                    <i class="fa fa-fw fa-globe"></i>
+                  
+                  豆瓣
+                </a>
+              </span>
+            
+          
+        </div>
+
+        
+        
+
+        
+        
+          <div class="links-of-blogroll motion-element links-of-blogroll-inline">
+            <div class="links-of-blogroll-title">
+              <i class="fa  fa-fw fa-globe"></i>
+              Links
+            </div>
+            <ul class="links-of-blogroll-list">
+              
+                <li class="links-of-blogroll-item">
+                  <a href="http://www.liaoxuefeng.com/" title="廖雪峰的官方网站" target="_blank">廖雪峰的官方网站</a>
+                </li>
+              
+                <li class="links-of-blogroll-item">
+                  <a href="https://coolshell.cn" title="CoolShell" target="_blank">CoolShell</a>
+                </li>
+              
+                <li class="links-of-blogroll-item">
+                  <a href="http://www.ruanyifeng.com/blog/archives.html" title="阮一峰的网络日志" target="_blank">阮一峰的网络日志</a>
+                </li>
+              
+                <li class="links-of-blogroll-item">
+                  <a href="https://1byte.io" title="1byte" target="_blank">1byte</a>
+                </li>
+              
+                <li class="links-of-blogroll-item">
+                  <a href="https://catcoding.me/" title="程序员的喵" target="_blank">程序员的喵</a>
+                </li>
+              
+                <li class="links-of-blogroll-item">
+                  <a href="https://blog.douchi.space/" title="椒盐豆豉" target="_blank">椒盐豆豉</a>
+                </li>
+              
+                <li class="links-of-blogroll-item">
+                  <a href="https://hutusi.com/" title="胡涂说" target="_blank">胡涂说</a>
+                </li>
+              
+            </ul>
+          </div>
+        
+
+        
+
+      </section>
+
+      
+      <!--noindex-->
+        <section class="post-toc-wrap motion-element sidebar-panel sidebar-panel-active">
+          <div class="post-toc">
+
+            
+              
+            
+
+            
+              <div class="post-toc-content"><ol class="nav"><li class="nav-item nav-level-2"><a class="nav-link" href="#01-先想清楚电脑要做什么"><span class="nav-number">1.</span> <span class="nav-text">01 先想清楚电脑要做什么</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#我的-MacBook-Air-和-Mac-mini-是怎么分工的"><span class="nav-number">1.1.</span> <span class="nav-text">我的 MacBook Air 和 Mac mini 是怎么分工的</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#02-显示器：先看自己用得舒不舒服"><span class="nav-number">2.</span> <span class="nav-text">02 显示器：先看自己用得舒不舒服</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#03-软件：先把经常做的事情配顺手"><span class="nav-number">3.</span> <span class="nav-text">03 软件：先把经常做的事情配顺手</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#打开和切换应用"><span class="nav-number">3.1.</span> <span class="nav-text">打开和切换应用</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#运行命令和-AI-Agent"><span class="nav-number">3.2.</span> <span class="nav-text">运行命令和 AI Agent</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#浏览器插件"><span class="nav-number">3.3.</span> <span class="nav-text">浏览器插件</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#其他电脑软件"><span class="nav-number">3.4.</span> <span class="nav-text">其他电脑软件</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#04-手机：订阅应用和设备之间的配合"><span class="nav-number">4.</span> <span class="nav-text">04 手机：订阅应用和设备之间的配合</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#05-从哪里开始"><span class="nav-number">5.</span> <span class="nav-text">05 从哪里开始</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#06-更新、购买与答疑"><span class="nav-number">6.</span> <span class="nav-text">06 更新、购买与答疑</span></a></li></ol></div>
+            
+
+          </div>
+        </section>
+      <!--/noindex-->
+      
+
+      
+    </div>
+  </aside>
+
+
+        
+      </div>
+    </main>
+
+    <footer id="footer" class="footer">
+      <div class="footer-inner">
+        <div class="copyright">
+  
+  &copy; 
+  <span itemprop="copyrightYear">2026</span>
+  <span class="with-love">
+    <i class="fa fa-heart"></i>
+  </span>
+  <span class="author" itemprop="copyrightHolder">deppwang</span>
+</div>
+
+
+<div class="powered-by">
+  由 <a class="theme-link" href="https://hexo.io">Hexo</a> 强力驱动
+</div>
+
+<div class="theme-info">
+  主题 -
+  <a class="theme-link" href="https://github.com/iissnan/hexo-theme-next">
+    NexT.Pisces
+  </a>
+</div>
+
+
+<script>
+(function(){
+    var bp = document.createElement('script');
+    var curProtocol = window.location.protocol.split(':')[0];
+    if (curProtocol === 'https') {
+        bp.src = 'https://zz.bdstatic.com/linksubmit/push.js';
+    }
+    else {
+        bp.src = 'http://push.zhanzhang.baidu.com/push.js';
+    }
+    var s = document.getElementsByTagName("script")[0];
+    s.parentNode.insertBefore(bp, s);
+})();
+</script>
+
+
+
+        
+
+        
+      </div>
+    </footer>
+
+    
+      <div class="back-to-top">
+        <i class="fa fa-arrow-up"></i>
+        
+      </div>
+    
+
+  </div>
+
+  
+
+<script type="text/javascript">
+  if (Object.prototype.toString.call(window.Promise) !== '[object Function]') {
+    window.Promise = null;
+  }
+</script>
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  <script type="text/javascript" src="/lib/jquery/index.js?v=2.1.3"></script>
+
+  
+  <script type="text/javascript" src="/lib/fastclick/lib/fastclick.min.js?v=1.0.6"></script>
+
+  
+  <script type="text/javascript" src="/lib/jquery_lazyload/jquery.lazyload.js?v=1.9.7"></script>
+
+  
+  <script type="text/javascript" src="/lib/velocity/velocity.min.js?v=1.2.1"></script>
+
+  
+  <script type="text/javascript" src="/lib/velocity/velocity.ui.min.js?v=1.2.1"></script>
+
+  
+  <script type="text/javascript" src="/lib/fancybox/source/jquery.fancybox.pack.js?v=2.1.5"></script>
+
+
+  
+
+
+  <script type="text/javascript" src="/js/src/utils.js?v=5.1.1"></script>
+
+  <script type="text/javascript" src="/js/src/motion.js?v=5.1.1"></script>
+
+
+
+  
+  
+
+
+  <script type="text/javascript" src="/js/src/affix.js?v=5.1.1"></script>
+
+  <script type="text/javascript" src="/js/src/schemes/pisces.js?v=5.1.1"></script>
+
+
+
+  
+  <script type="text/javascript" src="/js/src/scrollspy.js?v=5.1.1"></script>
+<script type="text/javascript" src="/js/src/post-details.js?v=5.1.1"></script>
+
+
+
+  
+
+
+  <script type="text/javascript" src="/js/src/bootstrap.js?v=5.1.1"></script>
+
+
+
+  
+
+
+  
+
+    
+      <script id="dsq-count-scr" src="https://deppwang-1.disqus.com/count.js" async></script>
+    
+
+    
+      <script type="text/javascript">
+        var disqus_config = function () {
+          this.page.url = 'https://depp.wang/2026/devices-and-software/';
+          this.page.identifier = '2026/devices-and-software/';
+          this.page.title = '设备与软件：先搭一个稳定的生产力环境';
+        };
+        var d = document, s = d.createElement('script');
+        s.src = 'https://deppwang-1.disqus.com/embed.js';
+        s.setAttribute('data-timestamp', '' + +new Date());
+        (d.head || d.body).appendChild(s);
+      </script>
+    
+
+  
+
+
+
+
+	
+
+
+
+
+
+  
+
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+  
+  
+  
+  <link rel="stylesheet" href="/lib/algolia-instant-search/instantsearch.min.css">
+
+  
+  
+  <script src="/lib/algolia-instant-search/instantsearch.min.js"></script>
+  
+
+  <script src="/js/src/algolia-search.js?v=5.1.1"></script>
+
+
+
+  
+<script>
+  (function() {
+    function leancloudSelector(url) {
+      url = encodeURI(url);
+      return document.getElementById(url).querySelector('.leancloud-visitors-count');
+    }
+
+    function addCount(Counter) {
+      var visitors = document.querySelector('.leancloud_visitors');
+      var url = decodeURI(visitors.id);
+      var title = visitors.dataset.flagTitle;
+
+      Counter('get', '/classes/Counter?where=' + encodeURIComponent(JSON.stringify({ url })))
+        .then(response => response.json())
+        .then(({ results }) => {
+          if (results.length > 0) {
+            var counter = results[0];
+            
+            Counter('put', '/classes/Counter/' + counter.objectId, { time: { '__op': 'Increment', 'amount': 1 } })
+              .catch(error => {
+                console.error('Failed to save visitor count', error);
+              });
+          } else {
+              Counter('post', '/classes/Counter', { title, url, time: 1 })
+                .then(response => response.json())
+                .then(() => {
+                  
+                })
+                .catch(error => {
+                  console.error('Failed to create', error);
+                });
+            
+          }
+        })
+        .catch(error => {
+          console.error('LeanCloud Counter Error', error);
+        });
+    }
+
+    function showTime(Counter) {
+      var visitors = document.querySelectorAll('.leancloud_visitors');
+      var entries = [...visitors].map(element => {
+        return decodeURI(element.id);
+      });
+
+      Counter('get', '/classes/Counter?where=' + encodeURIComponent(JSON.stringify({ url: { '$in': entries } })))
+        .then(response => response.json())
+        .then(({ results }) => {
+          for (let url of entries) {
+            let target = results.find(item => item.url === url);
+            leancloudSelector(url).innerText = target ? target.time : 0;
+          }
+        })
+        .catch(error => {
+          console.error('LeanCloud Counter Error', error);
+        });
+    }
+
+    let { app_id, app_key, server_url } = {"enable":true,"app_id":"YCDSsaG01kYysEWoWlB3RF4O-MdYXbMMI","app_key":"AjFBNu3SKV0SwMNsiIxA0mQv","server_url":"https://ycdssag0.api.lncldglobal.com"};
+    function fetchData(api_server) {
+      var Counter = (method, url, data) => {
+        return fetch(`${api_server}/1.1${url}`, {
+          method,
+          headers: {
+            'X-LC-Id'     : app_id,
+            'X-LC-Key'    : app_key,
+            'Content-Type': 'application/json',
+          },
+          body: JSON.stringify(data)
+        });
+      };
+      if (true && document.querySelector('.leancloud_visitors')) {
+        addCount(Counter);
+      } else if (!true && $('.leancloud_visitors').length) {
+        showTime(Counter);
+      }
+    }
+
+    let api_server = app_id.slice(-9) !== '-MdYXbMMI' ? server_url : `https://${app_id.slice(0, 8).toLowerCase()}.api.lncldglobal.com`;
+
+    if (api_server) {
+      fetchData(api_server);
+    } else {
+      fetch('https://app-router.leancloud.cn/2/route?appId=' + app_id)
+        .then(response => response.json())
+        .then(({ api_server }) => {
+          fetchData('https://' + api_server);
+        });
+    }
+  })();
+</script>
+
+  
+<script>
+  (function() {
+    var elements = Array.from(document.querySelectorAll('.leancloud_visitors'));
+    if (!elements.length) return;
+    var endpoint = "https://blog-views.depp.wang/views";
+    var isPost = true;
+    if (isPost && elements[0].dataset.cloudflareCounted) return;
+    var paths = elements.map(function(element) { return decodeURI(element.id); });
+    elements.forEach(function(element) {
+      element.querySelector('.leancloud-visitors-count').textContent = '—';
+    });
+    function display(counts) {
+      elements.forEach(function(element, index) {
+        var count = counts[paths[index]];
+        if (Number.isSafeInteger(count) && count >= 0) {
+          element.querySelector('.leancloud-visitors-count').textContent = count;
+        }
+      });
+    }
+    function read(response) {
+      if (!response.ok) throw new Error('Counter request failed');
+      return response.json();
+    }
+    var request;
+    if (isPost) {
+      elements[0].dataset.cloudflareCounted = 'true';
+      request = fetch(endpoint, {
+        method: 'POST', credentials: 'omit', cache: 'no-store',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ path: paths[0] })
+      }).then(read).then(function(data) {
+        var counts = {}; counts[data.path] = data.views; display(counts);
+      });
+    } else {
+      request = Promise.all(Array.from({ length: Math.ceil(paths.length / 50) }, function(_, index) {
+        var query = paths.slice(index * 50, index * 50 + 50).map(function(path) {
+          return 'path=' + encodeURIComponent(path);
+        }).join('&');
+        return fetch(endpoint + '?' + query, { credentials: 'omit', cache: 'no-store' })
+          .then(read).then(function(data) { display(data.counts); });
+      }));
+    }
+    request.catch(function() { console.warn('Cloudflare view count is unavailable'); });
+  })();
+</script>
+
+  
+<script>
+(function(){
+    var bp = document.createElement('script');
+    var curProtocol = window.location.protocol.split(':')[0];
+    if (curProtocol === 'https') {
+        bp.src = 'https://zz.bdstatic.com/linksubmit/push.js';        
+    }
+    else {
+        bp.src = 'http://push.zhanzhang.baidu.com/push.js';
+    }
+    var s = document.getElementsByTagName("script")[0];
+    s.parentNode.insertBefore(bp, s);
+})();
+</script>
+
+
+  
+
+  
+
+  
+
+</body>
+</html>
