@@ -8,8 +8,25 @@
     <atom:link href="/rss2.xml" rel="self" type="application/rss+xml"/>
     
     <description>每个人都需要有自己的哈姆雷特</description>
-    <pubDate>Wed, 02 Dec 2026 02:21:02 GMT</pubDate>
+    <pubDate>Thu, 03 Dec 2026 00:38:08 GMT</pubDate>
     <generator>http://hexo.io/</generator>
+    
+    <item>
+      <title>从 Codex 到 Paseo：我的 AI 工具是怎么配合的</title>
+      <link>https://depp.wang/2026/agent-tools/</link>
+      <guid>https://depp.wang/2026/agent-tools/</guid>
+      <pubDate>Thu, 03 Dec 2026 00:37:48 GMT</pubDate>
+      <description>
+      
+        &lt;p&gt;&lt;img src=&quot;https://hexoblog.r2.depp.wang/202612031796258177.jpg&quot; alt=&quot;&quot;&gt;&lt;/p&gt;
+&lt;p&gt;现在使用 AI Agent，我电脑里会用到好几个工具：Codex App、Codex CLI、cmux、Paseo，还有做视频和语音的 ChatCut、ElevenLabs 等。它们有些功能是重叠的，但我用下来发现，没有一个工具能解决所有问题，配合起来反而更顺手。&lt;/p&gt;
+      
+      </description>
+      
+      <content:encoded><![CDATA[<p><img src="https://hexoblog.r2.depp.wang/202612031796258177.jpg" alt=""></p><p>现在使用 AI Agent，我电脑里会用到好几个工具：Codex App、Codex CLI、cmux、Paseo，还有做视频和语音的 ChatCut、ElevenLabs 等。它们有些功能是重叠的，但我用下来发现，没有一个工具能解决所有问题，配合起来反而更顺手。</p><a id="more"></a><p>我原来主要使用 Codex，所以给 Codex CLI 配置的 MCP 最全。现在遇到需要调用这些工具的任务，我还是会优先使用它。但有些事情，用 Codex App 或者其他工具更方便。</p><p>比如让 Agent 操作浏览器时，我会用 Codex App 配合 ChatGPT 的 Chrome 插件。我使用 Codex CLI 时，有时会遇到无法唤起插件的情况，而通过 Codex App 使用要更顺利一些。Codex App 还有语音输入按钮，可以直接把说的话转成文字。搜索历史对话时，它也能搜索对话内容；我使用的 Codex CLI 搜索目前只能搜到标题。</p><p>在终端里使用 Codex CLI 时，我现在用 cmux。它可以通过 Workspace 和 Tab 管理不同的项目，还支持分屏，我可以把多个项目或 Agent 平铺在同一个窗口里，来回查看比较方便。</p><p>使用 cmux 时我调整过两个地方。一个是复制文字：我遇到过在 Codex CLI 里选中文字后不能直接复制的问题，需要在 Codex 的配置里设置选中后复制。另一个是快捷键，我更习惯用 Control 加数字切换 Workspace，用 Command 加数字切换 Tab，所以把默认快捷键改成了自己习惯的方式。</p><p>Codex CLI 除了可以调用我配置的 MCP，还支持实时语音聊天。我制作视频时也会用到它：在 ChatCut 里选择 Codex CLI 作为 Agent，让它配合 ChatCut 完成剪辑。这里我觉得也和模型有关，我目前使用 GPT 模型配合 ChatCut，做出来的效果比较符合我的要求。</p><p>Paseo 是我后来用来解决多设备查看的问题的。我在手机上远程查看电脑里的 Codex 会话时，经常遇到提示会话已经在其他 Agent 中打开，导致无法查看。最开始使用 Paseo，就是想解决多设备之间实时查看和继续对话的问题。</p><p>用了一段时间后，我发现 Paseo 还可以把本机不同的 Agent CLI 放在一起管理，在同一个地方使用多个 Agent，对话数据也可以在原来的 Agent 里查看。它还能管理不同设备上的 Agent：我把 MacBook Air 和 Mac mini 都接进去，因为 Mac mini 一直开着，出门后也可以在手机上使用 Mac mini 上的 Agent。</p><p>Paseo 还有 Agent 编排功能。我原来想的是，在 Codex 这样的单个 Agent 里，给不同的任务指定不同的模型，不用每次都手动切换。后来发现 Paseo 更进一步：它可以管理当前电脑或多台设备上的不同 Agent，给不同的 Agent 指派任务和模型，让它们配合完成工作。</p><p>视频制作方面，我使用 ChatCut。我也试过一些开源的、号称可以一键生成视频的工具，但目前做出来的效果，我觉得还是 ChatCut 更好。具体原因我也不确定，可能和它的提示词或其他处理方式有关。</p><p>ChatCut 的 AI 配音需要会员，而我平时制作视频不怎么用视频生成，所以没有订阅会员。需要文字转语音时，我使用 ElevenLabs，它也可以制作自己的声音。ElevenLabs 同样需要付费，我当时首月好像是 1 美元，对我来说比直接订阅 ChatCut 会员更合适。</p><p>语音转文字我使用 Wispr Flow。之前写过一篇 <a href="AI%20语音输入工作流：DJI%20Mic%20Mini%202、Wispr%20Flow%20和%20Vibe%20Coding.md">《AI 语音输入工作流：DJI Mic Mini 2、Wispr Flow 和 Vibe Coding》</a>，里面说了我的使用方式。Codex App 自带语音输入按钮，在其他需要输入文字的地方，我也可以使用 Wispr Flow。</p><p>账号管理方面，我使用 CC Switch。电脑上有多个 Agent 账号时，可以把账号授权添加进去，按需要切换；它也可以配置第三方 API。Sub2API 则是用来把订阅转换成 API 使用的，我之前也写过<a href="使用%20Sub2API%20在%20Mac%20mini%20中搭建一个自用%20AI%20API%20中转站.md">在 Mac mini 上搭建自用 AI API 中转站</a>的过程。</p><p>除了这些工具，我还会用 IDEA 查看代码，用 Obsidian 查看笔记和文章，Markdown 文件有时也会用 Typora 查看。ChatGPT 网页版主要用来练习英语对话和问一些日常问题，我觉得它的实时语音对话体验比较好。遇到一些简单问题，有时也会直接问 DeepSeek。</p><p>这些工具有些功能看起来差不多，但放到我的日常使用里，各有方便的地方。电脑前可以用 cmux 管理多个项目，需要操作浏览器时用 Codex App，出门后可以通过 Paseo 使用家里的 Mac mini；做视频时让 Codex CLI 配合 ChatCut，需要配音再交给 ElevenLabs。我现在就是这样把它们配合起来使用的。</p>]]></content:encoded>
+      
+      <comments>https://depp.wang/2026/agent-tools/#disqus_thread</comments>
+    </item>
     
     <item>
       <title>我把这些年折腾过的设备、软件和网络，整理成一本手册</title>
@@ -363,24 +380,6 @@
       <content:encoded><![CDATA[<p>最近在用 DashPlayer 看《绝命毒师》学英语，体验下来觉得还可以，推荐给也想用本地视频、音频学英语的朋友。软件开源免费，可以控制字幕显示，也方便反复听一句台词。</p><p>它支持 Windows 和 Mac，我自己用的是 Mac，下面就按我在 Mac 上的使用方式来写。</p><p>先到<a href="https://github.com/solidSpoon/DashPlayer/releases/latest" target="_blank" rel="noopener">官方下载页面</a>，展开 Assets，找到适合自己电脑的安装包。Mac 下载以 <code>.dmg</code> 结尾的文件，M 系列芯片选 <code>arm64</code>，Intel 芯片选 <code>x64</code>，不要下载 Source code，那是源代码。下载后打开，把 DashPlayer 拖进 Applications 文件夹就可以了。<a href="https://github.com/solidSpoon/DashPlayer#安装指南" target="_blank" rel="noopener">安装说明</a>。</p><a id="more"></a><p><img src="https://hexoblog.r2.depp.wang/202610271793111463.png" alt=""></p><p>接下来准备视频和对应的字幕文件。我现在用的是《绝命毒师》，一般是在<a href="https://www.alipansou.com/" target="_blank" rel="noopener">猫狸盘搜</a>中找资源，目前我找到的资源只有「迅雷云盘」中有。<a href="https://pan.xunlei.com/s/VOsoyJYMZi8SXWPcR_UX7dsvA1?pwd=2n7x&origin=runegg" target="_blank" rel="noopener">《绝命毒师》具体资源链接</a>。</p><p><img src="https://hexoblog.r2.depp.wang/202610271793111664.png" alt=""></p><p>DashPlayer 的按句播放等操作需要用到字幕文件，所以最好找到和视频对应的字幕。如果没有的话也可以用 AI 生成，但我还是更想用现成的翻译字幕，所以在 <a href="https://assrt.net/xml/sub/710/710027.xml" target="_blank" rel="noopener">assrt.net</a> 中找了对应的字幕文件。</p><p><img src="https://hexoblog.r2.depp.wang/202610271793112424.png" alt=""></p><p>准备好后，在 DashPlayer 里通过「打开文件」选择视频和字幕。不过，我偶尔会碰到打开视频后，再打开字幕没有反应的情况，还没确定是什么原因。</p><p>字幕文件准备好了，还有一个问题：视频画面里本身就带着中英文字幕，在播放器里关字幕也去不掉。我想练英语，希望视频不要带中文字幕，但找了很久没找到合适的版本，就想到一个曲线救国的办法：用字幕遮挡工具，把画面里的中文字幕挡住。</p><p>这个字幕遮挡工具叫 <a href="https://github.com/Yihang-Wang/menu-bar-cover/releases/tag/v0.1.1" target="_blank" rel="noopener">Menu Bar Cover</a>。也是需要你下载安装的。它默认是菜单栏遮挡，使用这个快捷键 <code>Cmd + Option + M</code> 切换到字幕遮挡。 </p><p><img src="https://hexoblog.r2.depp.wang/202610271793112769.png" alt=""></p><p>通过快捷键调整遮挡的高度、宽度和位置，就可以把画面里的中文字幕挡住。</p><p><img src="https://hexoblog.r2.depp.wang/202610271793110377.png" alt=""></p><p>不过，Menu Bar Cover 我用着偶尔会碰到 D 键失灵，退出遮挡工具后才能恢复。</p><p>我一般会先正常开着中英文字幕看一遍，第二遍再专门拿来学英语。第一遍先把剧情看了，第二遍就不会一直被剧情吸引，可以把注意力放在台词上。我配置跳过没有台词的部分，专门听有对话的地方。</p><p>界面上，我会关掉侧面的字幕列表，只留下方的字幕条，设置成只显示英文。快捷键切换字幕很方便，我常用 B 键来显示或隐藏字幕。</p><p>遇到不认识的单词，也可以用它的查词功能。当前版本已经内置离线常用词词典，不配置 API Key 也能查基本释义；AI 查词、字幕翻译和整句学习等功能，则需要另外配置 AI 接口。软件免费，自己接入的 AI 服务可能会收费，具体配置可以看<a href="https://github.com/solidSpoon/DashPlayer#ai-功能配置" target="_blank" rel="noopener">官方说明</a>。</p><p><img src="https://hexoblog.r2.depp.wang/202610271793110585.png" alt=""></p><p>如果不想坐在电脑前看视频，只想听听台词，也可以用「每日英语听力」。我也让 AI 生成了一些《绝命毒师》的对白听力内容，把链接放在下面，想纯听英语的朋友也可以直接听。</p><p><a href="https://cn.eudic.net/ting/openChannel?id=385e5245-9197-431f-b202-4c9858ae62f5" target="_blank" rel="noopener">【每日英语听力中的《绝命毒师》台词听力链接。】</a></p>]]></content:encoded>
       
       <comments>https://depp.wang/2026/dashplayer/#disqus_thread</comments>
-    </item>
-    
-    <item>
-      <title>花 20 元，让实体卡手机也能用上 eSIM</title>
-      <link>https://depp.wang/2026/esim-euicc/</link>
-      <guid>https://depp.wang/2026/esim-euicc/</guid>
-      <pubDate>Mon, 26 Oct 2026 13:18:27 GMT</pubDate>
-      <description>
-      
-        &lt;p&gt;如果像出国旅游想用 eSIM 流量套餐，但手机只有实体卡槽，可以试试小白卡。&lt;/p&gt;
-&lt;p&gt;它就是一张可以写入 eSIM 信息的实体卡，写好之后，像普通手机卡一样插进手机使用。小白卡和 9eSIM 这类实体卡，基本原理一样，都是把 eSIM 套餐装进卡里。卡本身不带流量，套餐需要另外购买。&lt;/p&gt;
-&lt;p&gt;拼多多搜索「eSIM 小白卡」或「eUICC 实体卡」就能找到，我当时买的价格大概 20 元。买之前确认支持 EasyEUICC，以及能保存多少个套餐。只是旅游时用，没必要追求大容量。&lt;/p&gt;
-      
-      </description>
-      
-      <content:encoded><![CDATA[<p>如果像出国旅游想用 eSIM 流量套餐，但手机只有实体卡槽，可以试试小白卡。</p><p>它就是一张可以写入 eSIM 信息的实体卡，写好之后，像普通手机卡一样插进手机使用。小白卡和 9eSIM 这类实体卡，基本原理一样，都是把 eSIM 套餐装进卡里。卡本身不带流量，套餐需要另外购买。</p><p>拼多多搜索「eSIM 小白卡」或「eUICC 实体卡」就能找到，我当时买的价格大概 20 元。买之前确认支持 EasyEUICC，以及能保存多少个套餐。只是旅游时用，没必要追求大容量。</p><a id="more"></a><p><img src="https://hexoblog.r2.depp.wang/202607181784369648.jpeg" alt=""><br><img src="https://hexoblog.r2.depp.wang/202607181784369633.jpeg" alt=""></p><p>安卓和苹果的区别，主要在怎么把套餐写进去。</p><p>安卓手机可以<a href="https://gitea.angry.im/PeterCxy/OpenEUICC/releases" target="_blank" rel="noopener">下载 EasyEUICC</a>，把小白卡插进手机，打开软件，扫描套餐商提供的二维码，就可以下载并写入。</p><p>不过，手机需要支持 OMAPI。我最开始用 OPPO Find X 写入就不行，当时发现它没有 NFC。这里容易误会：<strong>不是靠 NFC 把套餐写进卡里，真正需要的是 OMAPI 支持</strong>，不能只看有没有 NFC 来判断兼容性。<a href="https://easyeuicc.org/en/faq/" target="_blank" rel="noopener">兼容性说明</a></p><p>iPhone 则需要买一个兼容的 eSIM 读卡器，可以配合 <a href="https://www.9esim.com/en/software" target="_blank" rel="noopener">9eSIM iOS App</a> 使用。把小白卡放进读卡器，连接 iPhone，再通过 App 扫码写入。买的时候可以直接选「小白卡 + 读卡器」套装，我当时看比单买划算，也要注意读卡器是否适配自己的手机接口。</p><p><img src="https://hexoblog.r2.depp.wang/202607181784375755.jpeg" alt=""></p><p>我用读卡器时遇到过「下载失败」，拔出来换个面再插就好了，应该是接触不良。</p><p>写好之后，把小白卡放回手机卡槽，选择它作为上网用的卡，按套餐要求打开数据漫游，就可以使用了，读卡器不用一直插着。</p><p>如果卡里存了多个套餐，我这张卡可以在 iPhone 的「设置 → 蜂窝网络 → SIM 卡应用程序 → LPAe Menu」里切换。这个入口叫 <strong>SIM 卡应用程序</strong>，背后是卡片提供的 SIM 工具包菜单，并不是苹果自带的「eSIM 助手」。普通小白卡和 9eSIM 的常规实体卡，都可以用这种方式管理卡里的套餐，具体看卡片支持哪些功能。<a href="https://www.9esim.com/en/faq" target="_blank" rel="noopener">原理说明</a></p>]]></content:encoded>
-      
-      <comments>https://depp.wang/2026/esim-euicc/#disqus_thread</comments>
     </item>
     
   </channel>
