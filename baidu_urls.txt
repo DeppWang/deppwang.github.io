@@ -1,3 +1,4 @@
+https://depp.wang/2026/brush-teeth/
 https://depp.wang/2026/agent-tools/
 https://depp.wang/2026/personal-system-handbook/
 https://depp.wang/2026/devices-and-software/
@@ -97,4 +98,3 @@ https://depp.wang/2022/12/28/debug-docker-php-code-in-vscode/
 https://depp.wang/2022/12/08/nginx-hidden-rewrite/
 https://depp.wang/2022/12/04/read-1984/
 https://depp.wang/2022/11/24/change-chrome-default-keyboard-shortcuts/
-https://depp.wang/2022/11/23/iphone-call-to-mac/

@@ -8,8 +8,25 @@
     <atom:link href="/rss2.xml" rel="self" type="application/rss+xml"/>
     
     <description>每个人都需要有自己的哈姆雷特</description>
-    <pubDate>Thu, 03 Dec 2026 00:47:04 GMT</pubDate>
+    <pubDate>Fri, 04 Dec 2026 01:58:59 GMT</pubDate>
     <generator>http://hexo.io/</generator>
+    
+    <item>
+      <title>好好刷牙</title>
+      <link>https://depp.wang/2026/brush-teeth/</link>
+      <guid>https://depp.wang/2026/brush-teeth/</guid>
+      <pubDate>Fri, 04 Dec 2026 01:58:01 GMT</pubDate>
+      <description>
+      
+        &lt;p&gt;&lt;img src=&quot;https://hexoblog.r2.depp.wang/202612041796349454.jpg&quot; alt=&quot;&quot;&gt;&lt;/p&gt;
+&lt;p&gt;上大学之前，我刷牙刷得不太好，积累了不少牙垢，后来上大学时还去洗过牙。牙齿每天都要用到，平时可能不觉得有什么，一旦出了问题，吃东西会受影响，看牙的费用也是一笔不小的开支。&lt;/p&gt;
+      
+      </description>
+      
+      <content:encoded><![CDATA[<p><img src="https://hexoblog.r2.depp.wang/202612041796349454.jpg" alt=""></p><p>上大学之前，我刷牙刷得不太好，积累了不少牙垢，后来上大学时还去洗过牙。牙齿每天都要用到，平时可能不觉得有什么，一旦出了问题，吃东西会受影响，看牙的费用也是一笔不小的开支。</p><a id="more"></a><p>说到牙齿问题，我想到了歌手齐秦。<a href="https://news.haiwainet.cn/n/2016/0401/c3541083-29796870.html" target="_blank" rel="noopener">据报道，他一年植了 24 颗牙</a>，他自己估计还要半年才能恢复。我也听过一些说法，说他面容的变化、看起来显老和牙齿有关，但具体原因我并不清楚。这个经历也让我觉得，平时照顾好牙齿很重要，对以后的生活质量影响很大。所以想分享一下我平时刷牙的一些习惯和了解到的技巧。</p><p>首先，我觉得刷牙的时候要专注一点，不要一边刷牙一边做其他事情。注意力一旦放在别的事情上，可能就没有留意到哪些地方没刷到。</p><p>我现在用电动牙刷，一次大概两分钟，分成四个 30 秒。刷的时候主要注意牙齿和牙龈交界的地方，那里容易堆积牙菌斑。</p><p>第一个 30 秒刷上面的牙齿，重点是两边的后槽牙，把后槽牙周围都刷到。第二个 30 秒刷下面的牙齿，同样会注意两边的后槽牙，也会横着刷牙齿外面。第三个 30 秒上下刷牙齿外面，第四个 30 秒再上下刷牙齿里面。</p><p>以前我刷牙大多是横着刷，没有专门上下刷过。上下刷牙齿这个习惯，还是我和媳妇谈恋爱的时候，她告诉我的，我才学到这一点。</p><p>刷完牙之后，我还会顺手刷一下舌苔。另外，我了解到，用含氟牙膏刷完牙后，最好把泡沫吐干净，不要马上用水漱口，这样可以让牙膏里的氟在牙齿表面多停留一会儿，帮助预防蛀牙。不过刷完不马上漱口这一点，我自己目前还没有做到。</p><p>顺着这一点想，早上最好还是饭后刷牙，这样才更容易做到；如果是饭前刷牙，总不可能不漱口就直接去吃早餐。</p><p>除了刷牙，平时吃了残渣比较多的食物之后，我还会漱一下口。我理解这样可以冲掉一部分残渣，让它们少留在牙齿和牙缝里。我还买过一个冲牙器，但平时很少用，中午多数还是用清水漱口。</p><p>以前我不用牙线，觉得刷牙就够了，现在也开始用了。其实牙线不只是用来剔牙缝里塞住的食物，那样就和以前那种牙签差不多了。它更主要的作用，是清理牙刷不一定能刷到的牙龈处和牙缝，把里面的食物残渣和牙菌斑清理出来。</p><p>刷牙这件事虽然每天都在做，但还是值得花点心思。把牙齿照顾好，以后吃东西和生活都能更方便一些，也可能少花一些看牙的时间和费用。</p>]]></content:encoded>
+      
+      <comments>https://depp.wang/2026/brush-teeth/#disqus_thread</comments>
+    </item>
     
     <item>
       <title>从 Codex 到 Paseo：我的 AI 工具是怎么配合的</title>
@@ -362,24 +379,6 @@
       <content:encoded><![CDATA[<p><img src="https://hexoblog.r2.depp.wang/202610301793316575.jpg" alt=""></p><p>因为美国-伊朗战争，美国油价今年涨了不少。<a href="https://gasprices.aaa.com/2026/03/" target="_blank" rel="noopener">AAA 的数据</a>，2 月 26 日普通汽油全国均价还是每加仑 2.98 美元，到 <a href="https://gasprices.aaa.com/" target="_blank" rel="noopener">10 月 29 日</a>已经是 4.23 美元，涨了约 42%。换成我们习惯的升，大约是从每升 0.79 美元涨到了 1.12 美元。</p><p>涨幅确实不小，但我觉得，要看美国人加油到底贵不贵，还得把收入考虑进去。按汇率换成人民币，能看出价格差多少，却看不出这笔钱对当地人来说有多大的负担。我算了一下，按两国平均收入比较，美国人开油车的油费负担，还真可能跟我们开电车差不多，甚至更低。</p><a id="more"></a><p>先拿一辆百公里烧 8 升油的车算，按现在的油价，跑 100 公里要花约 8.93 美元。这里就只算烧油的钱。</p><p>收入用的是 2025 年人均可支配收入。美国经济分析局（BEA）的数据，按 <a href="https://fred.stlouisfed.org/series/A229RC0A052NBEA" target="_blank" rel="noopener">FRED 公布的修订值</a>，是每年 67,221 美元；中国<a href="https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962321.html" target="_blank" rel="noopener">国家统计局公布的数据</a>是每年 43,377 元。人均可支配收入，可以大致理解为平均到每个人头上、税后能拿来花或存的钱，不只是工资，也包括经营收入、养老金等，老人小孩也算在里面。它还没扣掉吃饭、房租这些生活开销。</p><p>把美国这笔油费除以美国人均收入，再乘以中国人均收入，就能算出：占收入同样一份的钱，放到中国是多少。</p><p>8.93 ÷ 67,221 × 43,377 ≈ 5.8 元（百公里）。</p><p>也就是说，美国人花 8.93 美元跑 100 公里，占平均收入的比例，跟我们花 5.8 元一样。折到每公里，也就是不到 6 分钱。</p><p>再看国内电车，特斯拉 Model Y 的<a href="https://www.tesla.cn/ownersmanual/modely/zh_cn/GUID-E414862C-CFA1-4A0B-9548-BE21C32CAA58.html" target="_blank" rel="noopener">官方 CLTC 百公里电耗约为 11.2～13.4 度</a>。这里假设百公里充入 15 度电，每度按 0.6 元算，跑同样的 100 公里要花 9 元。如果用每度 0.3 元的谷电，就是 4.5 元；在外面充电，假设电价加服务费每度 1.2 元，就要 18 元。</p><p>这么看，美国人烧油的负担，已经落在我们给电车充电的费用范围里了。跟每度 0.6 元的家充比还低一些，跟便宜的谷电比则高一点。当然，这里用的是全国平均收入，两国统计细节也有差异，只能粗略比较。如果中国这边改用城镇居民人均可支配收入，折算结果会变成约 7.5 元（百公里），仍然接近前面 9 元的家充费用。</p><p>而且，8 升还不算特别省油。像丰田 RAV4，旧款美版普通混动的<a href="https://www.toyota.com/content/dam/toyota/brochures/pdf/2024/rav4_ebrochure.pdf" target="_blank" rel="noopener">官方综合油耗</a>换算下来约为百公里 6 升，按同样的方法算，油费负担就降到了约 4.3 元（百公里）。如果一辆车能做到 5 升，那就是约 3.6 元。RAV4 到 2024 年已经<a href="https://pressroom.toyota.com/toyota-motor-north-america-reports-2024-u-s-sales-results/" target="_blank" rel="noopener">连续八年成为美国销量最高的 SUV</a>，我觉得省油也是这类车吸引买家的一个理由，油价相对收入不高，车本身又省油，日常开起来就更便宜了。</p><p>再往前看，油价还在每加仑 2.98 美元的时候，沿用同一组收入数据，百公里 8 升的车，折算后的油费负担只有约 4.1 元；6 升的车约 3 元，5 升的车约 2.5 元。这已经是每公里两三分钱的水平。还是拿百公里充入 15 度电来比，后面两种省油车，相当于我们用每度约 0.20 元、0.17 元的电给车充电。</p><p>按同样的收入比例看，美国便宜的也不只是汽油。居民用电在 <a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_03" target="_blank" rel="noopener">2026 年 8 月平均每度 0.1816 美元</a>，折算过来相当于我们每度约 0.12 元的负担，大约是每度 0.5 元的四分之一。不过，这也让我觉得，前面用的收入标准还是要说清楚，不能拿着一个系数去套所有人的生活。</p><p>我们有时候会把美国人花 1 美元，直接理解成中国人花 1 元，我觉得这样也不太合适，还是得看各自的收入。按前面的全国人均可支配收入，美国人花 1 美元的负担，相当于中国人花约 0.65 元；如果改用 Numbeo 的城市税后平均月薪，<a href="https://www.numbeo.com/cost-of-living/in/Los-Angeles" target="_blank" rel="noopener">洛杉矶约 4,154 美元</a>、<a href="https://www.numbeo.com/cost-of-living/in/Beijing" target="_blank" rel="noopener">北京约 11,233 元</a>，那洛杉矶人花 1 美元，就相当于北京人花约 2.70 元。</p><p> 再比较一下大城市的油价：<a href="https://gasprices.aaa.com/?state=CA" target="_blank" rel="noopener">AAA 公布的 10 月 29 日洛杉矶—长滩地区普通汽油均价</a>约为每加仑 6.02 美元，百公里 8 升油就要花约 12.72 美元。乘以 2.70，折算到北京相当于约 34.3 元（百公里），每公里约三毛四。北京电车如果按前面每度电 0.6 元、百公里充入 15 度电算，只要 9 元，同样里程的能源费用占收入的比例，约为前者的四分之一。至少在洛杉矶与北京这组比较里，北京电车家充的费用优势就很明显。</p><p>所以，我这里想说的还是油价这件事：美国人抱怨涨价很正常，同样一段路要多花四成的钱，谁都会不舒服。但按前面全国平均收入这笔账，涨价后开一辆省油车的油费负担，仍然能接近我们在家给电车充电的水平。具体到自己身上，当然得用自己的收入和油耗再算一遍，只看换成人民币后一升多少钱，还是少了一层比较。</p>]]></content:encoded>
       
       <comments>https://depp.wang/2026/us-gas-prices/#disqus_thread</comments>
-    </item>
-    
-    <item>
-      <title>用 DashPlayer 看美剧学英语</title>
-      <link>https://depp.wang/2026/dashplayer/</link>
-      <guid>https://depp.wang/2026/dashplayer/</guid>
-      <pubDate>Tue, 27 Oct 2026 15:09:27 GMT</pubDate>
-      <description>
-      
-        &lt;p&gt;最近在用 DashPlayer 看《绝命毒师》学英语，体验下来觉得还可以，推荐给也想用本地视频、音频学英语的朋友。软件开源免费，可以控制字幕显示，也方便反复听一句台词。&lt;/p&gt;
-&lt;p&gt;它支持 Windows 和 Mac，我自己用的是 Mac，下面就按我在 Mac 上的使用方式来写。&lt;/p&gt;
-&lt;p&gt;先到&lt;a href=&quot;https://github.com/solidSpoon/DashPlayer/releases/latest&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;官方下载页面&lt;/a&gt;，展开 Assets，找到适合自己电脑的安装包。Mac 下载以 &lt;code&gt;.dmg&lt;/code&gt; 结尾的文件，M 系列芯片选 &lt;code&gt;arm64&lt;/code&gt;，Intel 芯片选 &lt;code&gt;x64&lt;/code&gt;，不要下载 Source code，那是源代码。下载后打开，把 DashPlayer 拖进 Applications 文件夹就可以了。&lt;a href=&quot;https://github.com/solidSpoon/DashPlayer#安装指南&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;安装说明&lt;/a&gt;。&lt;/p&gt;
-      
-      </description>
-      
-      <content:encoded><![CDATA[<p>最近在用 DashPlayer 看《绝命毒师》学英语，体验下来觉得还可以，推荐给也想用本地视频、音频学英语的朋友。软件开源免费，可以控制字幕显示，也方便反复听一句台词。</p><p>它支持 Windows 和 Mac，我自己用的是 Mac，下面就按我在 Mac 上的使用方式来写。</p><p>先到<a href="https://github.com/solidSpoon/DashPlayer/releases/latest" target="_blank" rel="noopener">官方下载页面</a>，展开 Assets，找到适合自己电脑的安装包。Mac 下载以 <code>.dmg</code> 结尾的文件，M 系列芯片选 <code>arm64</code>，Intel 芯片选 <code>x64</code>，不要下载 Source code，那是源代码。下载后打开，把 DashPlayer 拖进 Applications 文件夹就可以了。<a href="https://github.com/solidSpoon/DashPlayer#安装指南" target="_blank" rel="noopener">安装说明</a>。</p><a id="more"></a><p><img src="https://hexoblog.r2.depp.wang/202610271793111463.png" alt=""></p><p>接下来准备视频和对应的字幕文件。我现在用的是《绝命毒师》，一般是在<a href="https://www.alipansou.com/" target="_blank" rel="noopener">猫狸盘搜</a>中找资源，目前我找到的资源只有「迅雷云盘」中有。<a href="https://pan.xunlei.com/s/VOsoyJYMZi8SXWPcR_UX7dsvA1?pwd=2n7x&origin=runegg" target="_blank" rel="noopener">《绝命毒师》具体资源链接</a>。</p><p><img src="https://hexoblog.r2.depp.wang/202610271793111664.png" alt=""></p><p>DashPlayer 的按句播放等操作需要用到字幕文件，所以最好找到和视频对应的字幕。如果没有的话也可以用 AI 生成，但我还是更想用现成的翻译字幕，所以在 <a href="https://assrt.net/xml/sub/710/710027.xml" target="_blank" rel="noopener">assrt.net</a> 中找了对应的字幕文件。</p><p><img src="https://hexoblog.r2.depp.wang/202610271793112424.png" alt=""></p><p>准备好后，在 DashPlayer 里通过「打开文件」选择视频和字幕。不过，我偶尔会碰到打开视频后，再打开字幕没有反应的情况，还没确定是什么原因。</p><p>字幕文件准备好了，还有一个问题：视频画面里本身就带着中英文字幕，在播放器里关字幕也去不掉。我想练英语，希望视频不要带中文字幕，但找了很久没找到合适的版本，就想到一个曲线救国的办法：用字幕遮挡工具，把画面里的中文字幕挡住。</p><p>这个字幕遮挡工具叫 <a href="https://github.com/Yihang-Wang/menu-bar-cover/releases/tag/v0.1.1" target="_blank" rel="noopener">Menu Bar Cover</a>。也是需要你下载安装的。它默认是菜单栏遮挡，使用这个快捷键 <code>Cmd + Option + M</code> 切换到字幕遮挡。 </p><p><img src="https://hexoblog.r2.depp.wang/202610271793112769.png" alt=""></p><p>通过快捷键调整遮挡的高度、宽度和位置，就可以把画面里的中文字幕挡住。</p><p><img src="https://hexoblog.r2.depp.wang/202610271793110377.png" alt=""></p><p>不过，Menu Bar Cover 我用着偶尔会碰到 D 键失灵，退出遮挡工具后才能恢复。</p><p>我一般会先正常开着中英文字幕看一遍，第二遍再专门拿来学英语。第一遍先把剧情看了，第二遍就不会一直被剧情吸引，可以把注意力放在台词上。我配置跳过没有台词的部分，专门听有对话的地方。</p><p>界面上，我会关掉侧面的字幕列表，只留下方的字幕条，设置成只显示英文。快捷键切换字幕很方便，我常用 B 键来显示或隐藏字幕。</p><p>遇到不认识的单词，也可以用它的查词功能。当前版本已经内置离线常用词词典，不配置 API Key 也能查基本释义；AI 查词、字幕翻译和整句学习等功能，则需要另外配置 AI 接口。软件免费，自己接入的 AI 服务可能会收费，具体配置可以看<a href="https://github.com/solidSpoon/DashPlayer#ai-功能配置" target="_blank" rel="noopener">官方说明</a>。</p><p><img src="https://hexoblog.r2.depp.wang/202610271793110585.png" alt=""></p><p>如果不想坐在电脑前看视频，只想听听台词，也可以用「每日英语听力」。我也让 AI 生成了一些《绝命毒师》的对白听力内容，把链接放在下面，想纯听英语的朋友也可以直接听。</p><p><a href="https://cn.eudic.net/ting/openChannel?id=385e5245-9197-431f-b202-4c9858ae62f5" target="_blank" rel="noopener">【每日英语听力中的《绝命毒师》台词听力链接。】</a></p>]]></content:encoded>
-      
-      <comments>https://depp.wang/2026/dashplayer/#disqus_thread</comments>
     </item>
     
   </channel>
