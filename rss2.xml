@@ -8,8 +8,25 @@
     <atom:link href="/rss2.xml" rel="self" type="application/rss+xml"/>
     
     <description>每个人都需要有自己的哈姆雷特</description>
-    <pubDate>Fri, 04 Dec 2026 02:02:49 GMT</pubDate>
+    <pubDate>Mon, 07 Dec 2026 01:05:18 GMT</pubDate>
     <generator>http://hexo.io/</generator>
+    
+    <item>
+      <title>用 AI Agent 写代码后，我怎么保护 SSH 私钥</title>
+      <link>https://depp.wang/2026/ssh-private-key/</link>
+      <guid>https://depp.wang/2026/ssh-private-key/</guid>
+      <pubDate>Mon, 07 Dec 2026 01:04:51 GMT</pubDate>
+      <description>
+      
+        &lt;p&gt;&lt;img src=&quot;https://hexoblog.r2.depp.wang/202612071796605376.jpg&quot; alt=&quot;&quot;&gt;&lt;/p&gt;
+&lt;p&gt;我用 GitHub 同步 Obsidian 笔记，也会从 MacBook Air 远程连到家里的 Mac mini 写代码。这两件事都会用到 SSH。以前我主要关心私钥有没有发给别人、电脑有没有被入侵。现在我会让 AI Agent 在电脑上读文件、跑命令，还得看它能读到哪些文件，以及它能用我的身份做哪些事。&lt;/p&gt;
+      
+      </description>
+      
+      <content:encoded><![CDATA[<p><img src="https://hexoblog.r2.depp.wang/202612071796605376.jpg" alt=""></p><p>我用 GitHub 同步 Obsidian 笔记，也会从 MacBook Air 远程连到家里的 Mac mini 写代码。这两件事都会用到 SSH。以前我主要关心私钥有没有发给别人、电脑有没有被入侵。现在我会让 AI Agent 在电脑上读文件、跑命令，还得看它能读到哪些文件，以及它能用我的身份做哪些事。</p><a id="more"></a><p>SSH 私钥就像是我访问服务器或 Git 仓库时用的一把钥匙。如果它以未加密的文件存在电脑上，而 AI Agent 又有权限读这个文件，私钥就可能被复制出去。一旦别人拿到了它，就可能在另一台电脑上访问这把钥匙有权限访问的仓库或服务器。</p><p>还有一种情况，AI Agent 读不到私钥内容，却能请电脑上的 SSH Agent 代它完成认证。所以保护私钥时，我会分开看两件事：这把钥匙能不能被拿走，在我的电脑上使用它时，要不要我同意。</p><p>我看了四种管法：1Password、Bitwarden、Secretive，还有给本地私钥加通行短语。它们的区别，主要在于私钥放在哪里，以及用的时候要不要我在电脑前确认。</p><p>1Password 把私钥放在加密的保险库里，由桌面应用完成签名。保险库解锁后，默认每个应用第一次用某把钥匙时要我批准，也可以设成每次都问。如果这时弹窗问能不能用那把钥匙，按 Touch ID 就是在批准这次签名。保险库锁了则要先解锁，没有 Touch ID 也可以输账户密码。</p><p>Bitwarden 也把私钥放在加密的保险库里。它可以每次都问，也可以记住授权，等到保险库锁定再问。Mac 锁屏时保险库是否跟着锁，要看自己的设置。只要保险库锁了，定时任务就得等人先解锁。</p><p>Secretive 把私钥留在 Mac 的安全隔区里，私钥无法导出。用的时候可以要求确认，也可以只发通知。只开通知时，我能知道钥匙被用了，任务也能继续。按我用的配置，Mac 锁屏后，两种模式都要先解锁 Mac，才能发起新的 SSH 认证。</p><p>最后一种是给本地私钥加通行短语。私钥文件在磁盘上是加密的，解锁后可以交给系统的 SSH Agent，后面用的时候就不用逐次确认。如果一个程序能连到已经加载了私钥的 SSH Agent，在这台电脑上就仍然可能用上这把钥匙。</p><p>我选方案时，最先考虑的是 Mac mini 上定时同步 Obsidian 的任务。人不在家时，它也得能从 GitHub 拉取改动，再把本地改动推上去。我又会远程连到这台 Mac 写代码，平时要访问几个仓库。所以我在 Mac mini 上只放了一把带通行短语的 GitHub 账号密钥，两个用途共用。配置简单一些，代价是同步任务也能用这把钥匙访问账号有权限访问的其他仓库。</p><p>MacBook Air 平时在我手边，我给手动操作用的账号密钥选了 Secretive，使用时发个通知。Obsidian 自动同步另用一把带通行短语的钥匙，权限只给存笔记的那个仓库。这样自动同步的时候不用等我解锁屏幕，也不会反复弹出 Secretive 的提示。</p><p>如果你平时都在电脑前，希望每次用私钥都得你点头，1Password 和 Bitwarden 都可以设成逐次确认。费用上，1Password 的个人和家庭订阅都包括这项功能，可以免费试用 14 天。Bitwarden 的个人免费账户就能用桌面版 SSH Agent。希望私钥留在 Mac 的安全隔区里，也可以看 Secretive。如果只想保护磁盘上的私钥，或者有任务需要在你不在时继续跑，带通行短语的私钥会更方便。</p><p>我在两台 Mac 上用了不同的办法，主要是因为它们平时做的事不一样。手动操作时，我愿意收到提示。如果有任务必须在我不在时跑完，我就多想一步，这个任务到底要访问哪些仓库，要不要给它单独配一把钥匙。</p>]]></content:encoded>
+      
+      <comments>https://depp.wang/2026/ssh-private-key/#disqus_thread</comments>
+    </item>
     
     <item>
       <title>好好刷牙</title>
@@ -361,24 +378,6 @@
       <content:encoded><![CDATA[<p>平时我主要用 Codex 写代码，最近也越来越多地用它写文章、整理想法。用下来，我最喜欢两个功能：实时语音对话，以及 Chrome 里的 ChatGPT 浏览器扩展。</p><p>一个方便我把想法说清楚，另一个帮我省掉浏览器里繁琐的手动操作。</p><p>先简单说一下这几个名字。<a href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT</a> 是 OpenAI 推出的 AI 助手，有网页版和 App 版。<a href="https://openai.com/codex/" target="_blank" rel="noopener">Codex</a> 则更偏向处理工作任务和写代码。</p><p>Codex 有 CLI 版本和 App 版本。App 版本集成在 ChatGPT App 里，CLI 版本是在电脑终端里使用的。</p><a id="more"></a><p><strong>先说实时语音对话。</strong> Codex App 里也有实时语音对话，平时习惯用 App 的朋友，可以直接在 App 里使用。</p><p><img src="https://hexoblog.r2.depp.wang/202610311793410946.png" alt=""></p><p>只是我自己更喜欢用 CLI。我现在用的入口，是在 Codex CLI 中输入 <code>/voice</code>，进入语音对话。</p><p><img src="https://hexoblog.r2.depp.wang/202610311793410995.png" alt=""></p><p>对我来说，它最大的好处是可以连续聊，不用把每一句话都手动敲出来。脑子里有什么想法，就先跟它说，没说清楚的地方再补充，也可以随时纠正前面说的内容。</p><p>比如写这篇文章，我就是先跟它聊，告诉它我想写哪两个功能，为什么觉得方便，自己会在哪些场景下用。把核心的点说完，再让它参考我最近几篇文章的风格，整理一版出来。看完以后，有哪里不合适，再接着说，让它修改。</p><p>这样写文章，对我来说要快一些。想法不需要一开始就整理得很完整，可以先说出来，在对话里慢慢理清楚，最后再整理成文章。</p><p>做项目时也是一样。</p><p>一个项目往往有很多背景信息。有些是以前做过的尝试，有些是当前的限制，还有些是我为什么想这样做。如果都靠打字，我很容易觉得麻烦，只写下眼前要它做的事情，把这些背景省掉了。</p><p>但这些被省掉的东西，可能恰好是 AI 理解我想法需要的信息。</p><p>换成说话，输入的门槛低了，我就更愿意把自己知道的东西都告诉它。哪里有前因后果，哪里有自己的考虑，都可以多讲一点。再让它把这些内容整理成项目文档，后面做事时，就有背景可以参考。</p><p>App 里原来也可以进行语音对话。不过，我平时用客户端比较少，更多时候还是在终端里做事。现在能在自己常用的 CLI 里直接聊，就方便了很多。</p><p><strong>另一个是 Chrome 里的 ChatGPT 浏览器扩展。</strong></p><p><img src="https://hexoblog.r2.depp.wang/202610311793410806.png" alt=""></p><p>我平时也会让 Codex 帮忙操作浏览器，把要做的事情通过语音或者文字在 CLI 里交代给它，再让它去页面里完成。</p><p>比如我的 Gmail 邮箱里，订阅和推广邮件比较多，重要的邮件容易被淹没。以前要自己一封封看，再找到退订入口，挺麻烦的。现在可以让它帮我查看，把我不需要的那类邮件退订掉。</p><p>还有一些英文邮件，我想知道里面讲了什么，或者找某一条具体的信息，也可以让它去查找、阅读，再把我关心的内容告诉我，不用自己一封封翻。</p><p>再比如上传视频，也可以让它帮忙打开上传页面、选择视频、填写标题和简介。很多原本需要自己在浏览器里一步步点击、输入的事情，都可以交代给它来做。遇到验证码、权限确认，或者它处理不了的步骤，再由自己接手。</p><p>我喜欢这个功能，主要就是因为它省掉了这些繁琐的操作。有些事情本身不难，但要自己找页面、点按钮、填内容，就容易嫌麻烦，一直拖着。现在可以直接把要做的事情告诉它，自己也就更愿意去处理了。</p><p>其实，不用浏览器扩展，通过 Codex 本身的 Computer Use 也能操作 Chrome。刚才我就把 ChatGPT 扩展关掉，让它通过桌面控制，在已经打开的抖音页面里搜索「AI」，也成功显示了搜索结果。装上浏览器扩展后，还可以让它读取网页内容，配合完成这些任务。</p><p>另外，看到网页里有不懂的内容，也可以打开扩展直接问它。这是一个顺手的小用途。安装和连接方式，可以参考<a href="https://learn.chatgpt.com/docs/chrome-extension" target="_blank" rel="noopener">浏览器扩展的官方说明</a>。</p><p>对我来说，这两个功能都减少了一些麻烦：语音对话让我更愿意把想法和背景说清楚，浏览器操作则让我更愿意去处理那些原本嫌繁琐的事情。</p><p>现在这篇文章，就是先通过对话把想法说出来，再让它整理成文字的。</p><p>用下来，我还有一个感想：AI 工具也需要有自己独特、或者做得更好用的功能，用户才会有更充分的理由选择它。</p><p>比如对我来说，CLI 里的实时语音对话，让我更容易把想法说清楚；浏览器扩展帮我省掉了不少手动操作。这些都是我愿意继续用它的理由。</p><p>所以，大模型公司除了提升模型能力，也需要不断改进产品，把用户日常要用的功能做得更方便。这个行业迭代这么快，用户的选择也多，能不能持续做出让人愿意用的功能，同样会带来很大的竞争压力。</p>]]></content:encoded>
       
       <comments>https://depp.wang/2026/codex-two-features/#disqus_thread</comments>
-    </item>
-    
-    <item>
-      <title>美国油价涨了，但相比中国来说还是便宜</title>
-      <link>https://depp.wang/2026/us-gas-prices/</link>
-      <guid>https://depp.wang/2026/us-gas-prices/</guid>
-      <pubDate>Thu, 29 Oct 2026 23:28:05 GMT</pubDate>
-      <description>
-      
-        &lt;p&gt;&lt;img src=&quot;https://hexoblog.r2.depp.wang/202610301793316575.jpg&quot; alt=&quot;&quot;&gt;&lt;/p&gt;
-&lt;p&gt;因为美国-伊朗战争，美国油价今年涨了不少。&lt;a href=&quot;https://gasprices.aaa.com/2026/03/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;AAA 的数据&lt;/a&gt;，2 月 26 日普通汽油全国均价还是每加仑 2.98 美元，到 &lt;a href=&quot;https://gasprices.aaa.com/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;10 月 29 日&lt;/a&gt;已经是 4.23 美元，涨了约 42%。换成我们习惯的升，大约是从每升 0.79 美元涨到了 1.12 美元。&lt;/p&gt;
-&lt;p&gt;涨幅确实不小，但我觉得，要看美国人加油到底贵不贵，还得把收入考虑进去。按汇率换成人民币，能看出价格差多少，却看不出这笔钱对当地人来说有多大的负担。我算了一下，按两国平均收入比较，美国人开油车的油费负担，还真可能跟我们开电车差不多，甚至更低。&lt;/p&gt;
-      
-      </description>
-      
-      <content:encoded><![CDATA[<p><img src="https://hexoblog.r2.depp.wang/202610301793316575.jpg" alt=""></p><p>因为美国-伊朗战争，美国油价今年涨了不少。<a href="https://gasprices.aaa.com/2026/03/" target="_blank" rel="noopener">AAA 的数据</a>，2 月 26 日普通汽油全国均价还是每加仑 2.98 美元，到 <a href="https://gasprices.aaa.com/" target="_blank" rel="noopener">10 月 29 日</a>已经是 4.23 美元，涨了约 42%。换成我们习惯的升，大约是从每升 0.79 美元涨到了 1.12 美元。</p><p>涨幅确实不小，但我觉得，要看美国人加油到底贵不贵，还得把收入考虑进去。按汇率换成人民币，能看出价格差多少，却看不出这笔钱对当地人来说有多大的负担。我算了一下，按两国平均收入比较，美国人开油车的油费负担，还真可能跟我们开电车差不多，甚至更低。</p><a id="more"></a><p>先拿一辆百公里烧 8 升油的车算，按现在的油价，跑 100 公里要花约 8.93 美元。这里就只算烧油的钱。</p><p>收入用的是 2025 年人均可支配收入。美国经济分析局（BEA）的数据，按 <a href="https://fred.stlouisfed.org/series/A229RC0A052NBEA" target="_blank" rel="noopener">FRED 公布的修订值</a>，是每年 67,221 美元；中国<a href="https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962321.html" target="_blank" rel="noopener">国家统计局公布的数据</a>是每年 43,377 元。人均可支配收入，可以大致理解为平均到每个人头上、税后能拿来花或存的钱，不只是工资，也包括经营收入、养老金等，老人小孩也算在里面。它还没扣掉吃饭、房租这些生活开销。</p><p>把美国这笔油费除以美国人均收入，再乘以中国人均收入，就能算出：占收入同样一份的钱，放到中国是多少。</p><p>8.93 ÷ 67,221 × 43,377 ≈ 5.8 元（百公里）。</p><p>也就是说，美国人花 8.93 美元跑 100 公里，占平均收入的比例，跟我们花 5.8 元一样。折到每公里，也就是不到 6 分钱。</p><p>再看国内电车，特斯拉 Model Y 的<a href="https://www.tesla.cn/ownersmanual/modely/zh_cn/GUID-E414862C-CFA1-4A0B-9548-BE21C32CAA58.html" target="_blank" rel="noopener">官方 CLTC 百公里电耗约为 11.2～13.4 度</a>。这里假设百公里充入 15 度电，每度按 0.6 元算，跑同样的 100 公里要花 9 元。如果用每度 0.3 元的谷电，就是 4.5 元；在外面充电，假设电价加服务费每度 1.2 元，就要 18 元。</p><p>这么看，美国人烧油的负担，已经落在我们给电车充电的费用范围里了。跟每度 0.6 元的家充比还低一些，跟便宜的谷电比则高一点。当然，这里用的是全国平均收入，两国统计细节也有差异，只能粗略比较。如果中国这边改用城镇居民人均可支配收入，折算结果会变成约 7.5 元（百公里），仍然接近前面 9 元的家充费用。</p><p>而且，8 升还不算特别省油。像丰田 RAV4，旧款美版普通混动的<a href="https://www.toyota.com/content/dam/toyota/brochures/pdf/2024/rav4_ebrochure.pdf" target="_blank" rel="noopener">官方综合油耗</a>换算下来约为百公里 6 升，按同样的方法算，油费负担就降到了约 4.3 元（百公里）。如果一辆车能做到 5 升，那就是约 3.6 元。RAV4 到 2024 年已经<a href="https://pressroom.toyota.com/toyota-motor-north-america-reports-2024-u-s-sales-results/" target="_blank" rel="noopener">连续八年成为美国销量最高的 SUV</a>，我觉得省油也是这类车吸引买家的一个理由，油价相对收入不高，车本身又省油，日常开起来就更便宜了。</p><p>再往前看，油价还在每加仑 2.98 美元的时候，沿用同一组收入数据，百公里 8 升的车，折算后的油费负担只有约 4.1 元；6 升的车约 3 元，5 升的车约 2.5 元。这已经是每公里两三分钱的水平。还是拿百公里充入 15 度电来比，后面两种省油车，相当于我们用每度约 0.20 元、0.17 元的电给车充电。</p><p>按同样的收入比例看，美国便宜的也不只是汽油。居民用电在 <a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_03" target="_blank" rel="noopener">2026 年 8 月平均每度 0.1816 美元</a>，折算过来相当于我们每度约 0.12 元的负担，大约是每度 0.5 元的四分之一。不过，这也让我觉得，前面用的收入标准还是要说清楚，不能拿着一个系数去套所有人的生活。</p><p>我们有时候会把美国人花 1 美元，直接理解成中国人花 1 元，我觉得这样也不太合适，还是得看各自的收入。按前面的全国人均可支配收入，美国人花 1 美元的负担，相当于中国人花约 0.65 元；如果改用 Numbeo 的城市税后平均月薪，<a href="https://www.numbeo.com/cost-of-living/in/Los-Angeles" target="_blank" rel="noopener">洛杉矶约 4,154 美元</a>、<a href="https://www.numbeo.com/cost-of-living/in/Beijing" target="_blank" rel="noopener">北京约 11,233 元</a>，那洛杉矶人花 1 美元，就相当于北京人花约 2.70 元。</p><p> 再比较一下大城市的油价：<a href="https://gasprices.aaa.com/?state=CA" target="_blank" rel="noopener">AAA 公布的 10 月 29 日洛杉矶—长滩地区普通汽油均价</a>约为每加仑 6.02 美元，百公里 8 升油就要花约 12.72 美元。乘以 2.70，折算到北京相当于约 34.3 元（百公里），每公里约三毛四。北京电车如果按前面每度电 0.6 元、百公里充入 15 度电算，只要 9 元，同样里程的能源费用占收入的比例，约为前者的四分之一。至少在洛杉矶与北京这组比较里，北京电车家充的费用优势就很明显。</p><p>所以，我这里想说的还是油价这件事：美国人抱怨涨价很正常，同样一段路要多花四成的钱，谁都会不舒服。但按前面全国平均收入这笔账，涨价后开一辆省油车的油费负担，仍然能接近我们在家给电车充电的水平。具体到自己身上，当然得用自己的收入和油耗再算一遍，只看换成人民币后一升多少钱，还是少了一层比较。</p>]]></content:encoded>
-      
-      <comments>https://depp.wang/2026/us-gas-prices/#disqus_thread</comments>
     </item>
     
   </channel>
