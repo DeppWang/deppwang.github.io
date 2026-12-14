@@ -91,19 +91,19 @@
 
 
 
-<meta name="description" content="我在 MacBook Air 上用 AI Agent 写代码，有时候需要用到云效、Teambition，还会用到 DBHub，让 AI 帮我查下数据库。访问云效、Teambition 需要 Token，连接数据库需要账号密码。但这几个服务的 Token 和数据库的账号密码，我都配在了另外一台电脑上。 之前写过一篇《[[Articles/用 AI Agent 写代码后，我怎么保护 SSH 私钥|用">
+<meta name="description" content="我在 MacBook Air 上用 AI Agent 写代码，有时候需要用到云效、Teambition，还会用到 DBHub，让 AI 帮我查下数据库。访问云效、Teambition 需要 Token，连接数据库需要账号密码。但这几个服务的 Token 和数据库的账号密码，我都配在了另外一台电脑上。 之前写过一篇《用 AI Agent 写代码后，我怎么保护 SSH 私钥》，SSH 私钥这里就不具">
 <meta name="keywords" content="AI,技术,数据安全">
 <meta property="og:type" content="article">
 <meta property="og:title" content="用 AI Agent 写代码，我是怎么保护数据安全的">
 <meta property="og:url" content="https://depp.wang/2026/ai-agent-data-security/index.html">
 <meta property="og:site_name" content="德普王">
-<meta property="og:description" content="我在 MacBook Air 上用 AI Agent 写代码，有时候需要用到云效、Teambition，还会用到 DBHub，让 AI 帮我查下数据库。访问云效、Teambition 需要 Token，连接数据库需要账号密码。但这几个服务的 Token 和数据库的账号密码，我都配在了另外一台电脑上。 之前写过一篇《[[Articles/用 AI Agent 写代码后，我怎么保护 SSH 私钥|用">
+<meta property="og:description" content="我在 MacBook Air 上用 AI Agent 写代码，有时候需要用到云效、Teambition，还会用到 DBHub，让 AI 帮我查下数据库。访问云效、Teambition 需要 Token，连接数据库需要账号密码。但这几个服务的 Token 和数据库的账号密码，我都配在了另外一台电脑上。 之前写过一篇《用 AI Agent 写代码后，我怎么保护 SSH 私钥》，SSH 私钥这里就不具">
 <meta property="og:locale" content="zh-Hans">
 <meta property="og:image" content="https://hexoblog.r2.depp.wang/202612141797207224.jpg">
-<meta property="og:updated_time" content="2026-12-14T00:29:08.906Z">
+<meta property="og:updated_time" content="2026-12-14T00:30:58.742Z">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="用 AI Agent 写代码，我是怎么保护数据安全的">
-<meta name="twitter:description" content="我在 MacBook Air 上用 AI Agent 写代码，有时候需要用到云效、Teambition，还会用到 DBHub，让 AI 帮我查下数据库。访问云效、Teambition 需要 Token，连接数据库需要账号密码。但这几个服务的 Token 和数据库的账号密码，我都配在了另外一台电脑上。 之前写过一篇《[[Articles/用 AI Agent 写代码后，我怎么保护 SSH 私钥|用">
+<meta name="twitter:description" content="我在 MacBook Air 上用 AI Agent 写代码，有时候需要用到云效、Teambition，还会用到 DBHub，让 AI 帮我查下数据库。访问云效、Teambition 需要 Token，连接数据库需要账号密码。但这几个服务的 Token 和数据库的账号密码，我都配在了另外一台电脑上。 之前写过一篇《用 AI Agent 写代码后，我怎么保护 SSH 私钥》，SSH 私钥这里就不具">
 <meta name="twitter:image" content="https://hexoblog.r2.depp.wang/202612141797207224.jpg">
 
 
@@ -366,7 +366,7 @@
               
                 <span class="post-meta-item-text">更新于</span>
               
-              <time title="更新于" itemprop="dateModified" datetime="2026-12-14T08:28:32+08:00">
+              <time title="更新于" itemprop="dateModified" datetime="2026-12-14T08:29:52+08:00">
                 2026-12-14
               </time>
             
@@ -420,7 +420,7 @@
       
         <p><img src="https://hexoblog.r2.depp.wang/202612141797207224.jpg" alt=""></p>
 <p>我在 MacBook Air 上用 AI Agent 写代码，有时候需要用到云效、Teambition，还会用到 DBHub，让 AI 帮我查下数据库。访问云效、Teambition 需要 Token，连接数据库需要账号密码。但这几个服务的 Token 和数据库的账号密码，我都配在了另外一台电脑上。</p>
-<p>之前写过一篇《[[Articles/用 AI Agent 写代码后，我怎么保护 SSH 私钥|用 AI Agent 写代码后，我怎么保护 SSH 私钥]]》，SSH 私钥这里就不具体展开了。这篇主要分享下我用 AI 写代码时，怎么处理三方 API Key 和项目里的一些账号密码。</p>
+<p>之前写过一篇《<a href="https://depp.wang/2026/ai-agent-ssh-security/">用 AI Agent 写代码后，我怎么保护 SSH 私钥</a>》，SSH 私钥这里就不具体展开了。这篇主要分享下我用 AI 写代码时，怎么处理三方 API Key 和项目里的一些账号密码。</p>
 <a id="more"></a>
 <h2 id="一、能不让-AI-知道账号密码的，就尽量不让它知道"><a href="#一、能不让-AI-知道账号密码的，就尽量不让它知道" class="headerlink" title="一、能不让 AI 知道账号密码的，就尽量不让它知道"></a>一、能不让 AI 知道账号密码的，就尽量不让它知道</h2><p>对于三方 API Key，我现在的做法是在另外一台电脑上加一层代理。我有一台 Mac mini，在上面单独建了个用户，当 VPS 用。</p>
 <ul>
