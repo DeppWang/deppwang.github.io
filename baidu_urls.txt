@@ -1,3 +1,4 @@
+https://depp.wang/2026/paseo-multi-mac-agents/
 https://depp.wang/2026/first-time-using-an-aed/
 https://depp.wang/2026/ai-agent-data-security/
 https://depp.wang/2026/monty-hall-problem/
@@ -97,4 +98,3 @@ https://depp.wang/2023/06/08/build-a-chatgpt-web-service/
 https://depp.wang/2023/05/28/solving-clashx-dns-issue-with-proxy-providers/
 https://depp.wang/2023/05/03/installing-and-migrating-sentry9/
 https://depp.wang/2023/03/19/chatgpt-plus-gpt-4/
-https://depp.wang/2023/01/28/a-jenkins-email-failure-troubleshooting-process/
