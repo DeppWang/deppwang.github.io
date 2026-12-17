@@ -1,3 +1,4 @@
+https://depp.wang/2026/wealth-day/
 https://depp.wang/2026/money-game/
 https://depp.wang/2026/paseo-multi-mac-agents/
 https://depp.wang/2026/first-time-using-an-aed/
@@ -97,4 +98,3 @@ https://depp.wang/2023/11/15/single-node-rolling-deployment-in-k8s-and-nacos-clu
 https://depp.wang/2023/09/15/macbook-pro-and-clashx-pro-as-bypass-router/
 https://depp.wang/2023/06/08/build-a-chatgpt-web-service/
 https://depp.wang/2023/05/28/solving-clashx-dns-issue-with-proxy-providers/
-https://depp.wang/2023/05/03/installing-and-migrating-sentry9/
